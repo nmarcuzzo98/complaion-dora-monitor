@@ -1,7 +1,45 @@
 {
-  "last_updated": "2026-11-29T15:15:12+00:00",
-  "total_events": 146,
+  "last_updated": "2026-11-30T18:35:05+00:00",
+  "total_events": 147,
   "events": [
+    {
+      "timestamp": "2026-11-30T18:31:09+00:00",
+      "id": "esma-dora",
+      "name": "ESMA - DORA",
+      "url": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/digital-operational-resilience-act-dora",
+      "type": "page",
+      "status": "changed",
+      "previous_hash": "ae370aa18f632bf5ab7078f65ba48d8bad68c2bbb1270aee8ef164715240db8b",
+      "new_hash": "65ddee2d35f858395c7582460d578561597344b5cce922cd1cbb2a732d654dea",
+      "diff": {
+        "added": 0,
+        "removed": 1,
+        "summary": "+0 aggiunte, -1 rimosse",
+        "truncated": false,
+        "lines": [
+          {
+            "op": " ",
+            "text": "Sanctions and Enforcement"
+          },
+          {
+            "op": " ",
+            "text": "Supervisory Convergence"
+          },
+          {
+            "op": "-",
+            "text": "Toggle submenu"
+          },
+          {
+            "op": " ",
+            "text": "Supervisory Convergence Tools"
+          },
+          {
+            "op": " ",
+            "text": "Enforcement Convergence Initiatives"
+          }
+        ]
+      }
+    },
     {
       "timestamp": "2026-11-23T17:31:15+00:00",
       "id": "ecb-supervision-priorities",
