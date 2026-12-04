@@ -168,6 +168,8 @@ RTS on ICT risk management and the simplified ICT risk management framework (DOR
 RTS on contractual arrangements on the use of ICT services supporting critical or important functions provided by ICT third-party service providers (DORA Art. 28.10)
 ITS on standard templates for the register of information (DORA Art. 28.9)
 RTS on the implementation of TLPT (DORA Art. 26.11)
+/
+Corrigendum
 RTS on subcontracting ICT services supporting critical or important functions (DORA Art. 30.5)
 Preparations for reporting of DORA registers of information
 Incident reporting
