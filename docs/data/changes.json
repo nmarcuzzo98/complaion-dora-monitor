@@ -1,7 +1,59 @@
 {
-  "last_updated": "2026-12-06T15:23:13+00:00",
-  "total_events": 153,
+  "last_updated": "2026-12-07T18:40:45+00:00",
+  "total_events": 155,
   "events": [
+    {
+      "timestamp": "2026-12-07T18:36:49+00:00",
+      "id": "eur-lex-2022-2554",
+      "name": "EUR-Lex - Regolamento (UE) 2022/2554 DORA",
+      "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32022R2554",
+      "type": "page",
+      "status": "changed",
+      "previous_hash": "82f203847992607b4d1e90245fe0ed4a37c68262b927950aa47264c158703851",
+      "new_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "timestamp": "2026-12-07T18:36:30+00:00",
+      "id": "bankit-cyber-norme",
+      "name": "Banca d'Italia - Norme cyber (include DORA)",
+      "url": "https://www.bancaditalia.it/focus/cybersicurezza/norme-cyber/index.html",
+      "type": "page",
+      "status": "changed",
+      "previous_hash": "91c0880523029f7a9a4559bc26baa4c4331be08743ff5a47657308897d97c794",
+      "new_hash": "428ad5849dc7d48ef346fd592c4b7d410c299644d6b5aebf3fbc9147a4d61ef7",
+      "diff": {
+        "added": 1,
+        "removed": 1,
+        "summary": "+1 aggiunte, -1 rimosse",
+        "truncated": false,
+        "lines": [
+          {
+            "op": " ",
+            "text": "Informativa Privacy"
+          },
+          {
+            "op": " ",
+            "text": "Preferenze cookie"
+          },
+          {
+            "op": "-",
+            "text": "Copyright e limiti di responsabilità"
+          },
+          {
+            "op": "+",
+            "text": "Diritto d'autore e limiti di responsabilità"
+          },
+          {
+            "op": " ",
+            "text": "Open Data - metadati AgID (RDF)"
+          },
+          {
+            "op": " ",
+            "text": "Altre informazioni legali"
+          }
+        ]
+      }
+    },
     {
       "timestamp": "2026-12-05T15:16:52+00:00",
       "id": "eur-lex-2022-2554",
