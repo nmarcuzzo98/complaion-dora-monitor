@@ -1,7 +1,49 @@
 {
-  "last_updated": "2026-12-07T18:40:45+00:00",
-  "total_events": 155,
+  "last_updated": "2026-12-08T17:48:28+00:00",
+  "total_events": 156,
   "events": [
+    {
+      "timestamp": "2026-12-08T17:44:53+00:00",
+      "id": "esma-dora",
+      "name": "ESMA - DORA",
+      "url": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/digital-operational-resilience-act-dora",
+      "type": "page",
+      "status": "changed",
+      "previous_hash": "fc5470da0b7274d7fc6fd15f0629dd56d4f4372d37e9449e258f43a9dff7fb97",
+      "new_hash": "a1e9c336a05a206fc26bfdcc4098c9ed7b42d1e4fe6b856f39850d98855192df",
+      "diff": {
+        "added": 1,
+        "removed": 1,
+        "summary": "+1 aggiunte, -1 rimosse",
+        "truncated": false,
+        "lines": [
+          {
+            "op": " ",
+            "text": "Contact & Help"
+          },
+          {
+            "op": " ",
+            "text": "Toggle submenu"
+          },
+          {
+            "op": "-",
+            "text": "Contact Information"
+          },
+          {
+            "op": "+",
+            "text": "Contact ESMA"
+          },
+          {
+            "op": " ",
+            "text": "FAQs"
+          },
+          {
+            "op": " ",
+            "text": "Glossary"
+          }
+        ]
+      }
+    },
     {
       "timestamp": "2026-12-07T18:36:49+00:00",
       "id": "eur-lex-2022-2554",
