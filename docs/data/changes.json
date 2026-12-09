@@ -1,7 +1,45 @@
 {
-  "last_updated": "2026-12-08T17:48:28+00:00",
-  "total_events": 156,
+  "last_updated": "2026-12-09T20:05:54+00:00",
+  "total_events": 157,
   "events": [
+    {
+      "timestamp": "2026-12-09T20:02:23+00:00",
+      "id": "esma-dora",
+      "name": "ESMA - DORA",
+      "url": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/digital-operational-resilience-act-dora",
+      "type": "page",
+      "status": "changed",
+      "previous_hash": "a1e9c336a05a206fc26bfdcc4098c9ed7b42d1e4fe6b856f39850d98855192df",
+      "new_hash": "b144e4488b02da6ee4fd37d2734051abcda811c9f968ab003ebbcdf0523305c1",
+      "diff": {
+        "added": 1,
+        "removed": 0,
+        "summary": "+1 aggiunte, -0 rimosse",
+        "truncated": false,
+        "lines": [
+          {
+            "op": " ",
+            "text": "Is the firm regulated?"
+          },
+          {
+            "op": " ",
+            "text": "Get ready to invest"
+          },
+          {
+            "op": "+",
+            "text": "Financial Education"
+          },
+          {
+            "op": " ",
+            "text": "Frauds and Scams related to ESMA Logo and ID"
+          },
+          {
+            "op": " ",
+            "text": "Publications for Investors"
+          }
+        ]
+      }
+    },
     {
       "timestamp": "2026-12-08T17:44:53+00:00",
       "id": "esma-dora",
