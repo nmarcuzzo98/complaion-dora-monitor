@@ -99,6 +99,7 @@ Insurance Risk Dashboard
 Occupational pensions risk dashboard
 Supervisory reporting
 Registers, lists and databases
+ESAs financial education repository
 Financial education map
 Data on sanctions imposed on insurance distributors
 Eurobarometer 2025: consumer trends in insurance and pension services
