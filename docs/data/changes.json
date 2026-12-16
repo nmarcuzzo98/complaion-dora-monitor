@@ -1,7 +1,2037 @@
 {
-  "last_updated": "2026-12-16T02:01:41+00:00",
-  "total_events": 160,
+  "last_updated": "2026-12-16T16:49:21+00:00",
+  "total_events": 163,
   "events": [
+    {
+      "timestamp": "2026-12-16T16:45:40+00:00",
+      "id": "ivass-reg-2554",
+      "name": "IVASS - Regolamento (UE) 2022/2554",
+      "url": "https://www.ivass.it/normativa/internazionale/internazionale-ue/regolamenti-europei/re-2022-2554/index.html",
+      "type": "page",
+      "status": "changed",
+      "previous_hash": "6ba3476e185c79463ed6cafc4caf483968302dec03ec60675fe42d92406f0798",
+      "new_hash": "cc854def5c30e1b14aafabe35fec1fad5a7640ea8a52001b1201302960826220",
+      "diff": {
+        "added": 4,
+        "removed": 126,
+        "summary": "+4 aggiunte, -126 rimosse",
+        "truncated": false,
+        "lines": [
+          {
+            "op": "-",
+            "text": "IVASS - Regolamento (UE) 2022/2554 del 14 dicembre 2022"
+          },
+          {
+            "op": "-",
+            "text": "torna alla home page"
+          },
+          {
+            "op": "-",
+            "text": "MENU DI NAVIGAZIONE"
+          },
+          {
+            "op": "-",
+            "text": "Strumenti"
+          },
+          {
+            "op": "-",
+            "text": "English version"
+          },
+          {
+            "op": "-",
+            "text": "EN"
+          },
+          {
+            "op": "-",
+            "text": "Cerca nel sito"
+          },
+          {
+            "op": "-",
+            "text": "L'IVASS in prospettiva"
+          },
+          {
+            "op": "-",
+            "text": "Per i consumatori"
+          },
+          {
+            "op": "-",
+            "text": "Per imprese e intermediari"
+          },
+          {
+            "op": "-",
+            "text": "Informazioni"
+          },
+          {
+            "op": "-",
+            "text": "Chi siamo"
+          },
+          {
+            "op": "-",
+            "text": "Normativa"
+          },
+          {
+            "op": "-",
+            "text": "Pubblicazioni e statistiche"
+          },
+          {
+            "op": "-",
+            "text": "Media"
+          },
+          {
+            "op": "-",
+            "text": "sei qui:"
+          },
+          {
+            "op": "-",
+            "text": "Home"
+          },
+          {
+            "op": "-",
+            "text": "Normativa"
+          },
+          {
+            "op": "-",
+            "text": "Normativa dell'Unione Europea"
+          },
+          {
+            "op": "-",
+            "text": "Regolamenti europei"
+          },
+          {
+            "op": "-",
+            "text": "Regolamento (UE) 2022/2554 del 14 dicembre 2022"
+          },
+          {
+            "op": "-",
+            "text": "Regolamento (UE) 2022/2554 del 14 dicembre 2022"
+          },
+          {
+            "op": "-",
+            "text": "Descrizione"
+          },
+          {
+            "op": "-",
+            "text": "Regolamento (UE) 2022/2554 del Parlamento Europeo e del Consiglio relativo alla resilienza operativa digitale per il settore finanziario e che modifica i regolamenti (CE) n. 1060/2009, (UE) n. 648/2012, (UE) n. 600/2014, (UE) n. 909/2014 e (UE) 2016/1011"
+          },
+          {
+            "op": "-",
+            "text": "Categoria"
+          },
+          {
+            "op": "-",
+            "text": "Normativa UE - Regolamenti Europei"
+          },
+          {
+            "op": "-",
+            "text": "data"
+          },
+          {
+            "op": "-",
+            "text": "14 dicembre 2022"
+          },
+          {
+            "op": "-",
+            "text": "Riferimenti GU"
+          },
+          {
+            "op": "-",
+            "text": "Gazzetta ufficiale dell'Unione europea L 333/1 del 27.12.2022"
+          },
+          {
+            "op": "-",
+            "text": "Ultimo aggiornamento"
+          },
+          {
+            "op": "-",
+            "text": "20 gennaio 2025"
+          },
+          {
+            "op": "-",
+            "text": "Documenti"
+          },
+          {
+            "op": "-",
+            "text": "Regolamento (UE) 2022/2554 del 14 dicembre 2022"
+          },
+          {
+            "op": "-",
+            "text": "pdf"
+          },
+          {
+            "op": "-",
+            "text": "1.5 MB"
+          },
+          {
+            "op": "-",
+            "text": "Regolamento che modifica i regolamenti (CE) n. 1060/2009, (UE) n. 648/2012, (UE) n. 600/2014, (UE) n. 909/2014 e (UE) 2016/1011"
+          },
+          {
+            "op": "-",
+            "text": "Navigazione"
+          },
+          {
+            "op": "-",
+            "text": "vai al livello superiore"
+          },
+          {
+            "op": "-",
+            "text": "Regolamenti europei"
+          },
+          {
+            "op": "-",
+            "text": "Footer"
+          },
+          {
+            "op": "-",
+            "text": "IVASS"
+          },
+          {
+            "op": "-",
+            "text": "Istituto per la Vigilanza sulle Assicurazioni"
+          },
+          {
+            "op": "-",
+            "text": "via del Quirinale 21"
+          },
+          {
+            "op": "-",
+            "text": "00187 Roma"
+          },
+          {
+            "op": "-",
+            "text": "Tel"
+          },
+          {
+            "op": "-",
+            "text": ": +39 06 421331"
+          },
+          {
+            "op": "-",
+            "text": "e-mail"
+          },
+          {
+            "op": "-",
+            "text": ":"
+          },
+          {
+            "op": "-",
+            "text": "email@ivass.it"
+          },
+          {
+            "op": "-",
+            "text": "PEC"
+          },
+          {
+            "op": "-",
+            "text": ":"
+          },
+          {
+            "op": "-",
+            "text": "ivass@pec.ivass.it"
+          },
+          {
+            "op": "-",
+            "text": "Contatti"
+          },
+          {
+            "op": "-",
+            "text": "Servizi online con accesso SPID"
+          },
+          {
+            "op": "-",
+            "text": "Lavorare in IVASS"
+          },
+          {
+            "op": "-",
+            "text": "Amministrazione trasparente"
+          },
+          {
+            "op": "-",
+            "text": "Social media policy (PDF)"
+          },
+          {
+            "op": "-",
+            "text": "Dichiarazione di accessibilità"
+          },
+          {
+            "op": "-",
+            "text": "Open Data - Metadati Agid (RDF)"
+          },
+          {
+            "op": "-",
+            "text": "Informazioni Legali"
+          },
+          {
+            "op": "-",
+            "text": "Privacy"
+          },
+          {
+            "op": "-",
+            "text": "Disclaimer"
+          },
+          {
+            "op": "-",
+            "text": "Copyright"
+          },
+          {
+            "op": "-",
+            "text": "Preferenze cookie"
+          },
+          {
+            "op": "-",
+            "text": "Seguici su"
+          },
+          {
+            "op": "-",
+            "text": "Instagram"
+          },
+          {
+            "op": "-",
+            "text": "LinkedIn"
+          },
+          {
+            "op": "-",
+            "text": "X"
+          },
+          {
+            "op": "-",
+            "text": "Newsletter"
+          },
+          {
+            "op": "-",
+            "text": "E-mail Alert"
+          },
+          {
+            "op": "-",
+            "text": "YouTube"
+          },
+          {
+            "op": "-",
+            "text": "Flickr"
+          },
+          {
+            "op": "-",
+            "text": "RSS"
+          },
+          {
+            "op": "-",
+            "text": "Siti d'interesse"
+          },
+          {
+            "op": "-",
+            "text": "(link esterni)"
+          },
+          {
+            "op": "-",
+            "text": "Banca d’Italia"
+          },
+          {
+            "op": "-",
+            "text": "Arbitro Assicurativo (AAS)"
+          },
+          {
+            "op": "-",
+            "text": "Consob"
+          },
+          {
+            "op": "-",
+            "text": "AGCM"
+          },
+          {
+            "op": "-",
+            "text": "COVIP"
+          },
+          {
+            "op": "-",
+            "text": "Ministero dell'Economia e delle Finanze"
+          },
+          {
+            "op": "-",
+            "text": "Comitato per l'Educazione Finanziaria"
+          },
+          {
+            "op": "-",
+            "text": "Ministero delle Imprese e del Made in Italy"
+          },
+          {
+            "op": "-",
+            "text": "EIOPA - European Insurance and Occupational Pensions Authority"
+          },
+          {
+            "op": "-",
+            "text": "IAIS - International Association of Insurance Supervisors"
+          },
+          {
+            "op": "-",
+            "text": "Ania"
+          },
+          {
+            "op": "-",
+            "text": "Consap"
+          },
+          {
+            "op": "-",
+            "text": "Numeri di contatto"
+          },
+          {
+            "op": "-",
+            "text": "Contact Center Polizze CAT-NAT"
+          },
+          {
+            "op": "-",
+            "text": "Numero Verde: 800 48 66 61"
+          },
+          {
+            "op": "-",
+            "text": "dal Lunedì al Venerdì dalle 8:30 alle 14:30"
+          },
+          {
+            "op": "-",
+            "text": "per chiamate dall'estero"
+          },
+          {
+            "op": "-",
+            "text": ":"
+          },
+          {
+            "op": "-",
+            "text": "+39 06 9435 8604"
+          },
+          {
+            "op": "-",
+            "text": "Contact Center Intermediari"
+          },
+          {
+            "op": "-",
+            "text": "+39 06 404 14 680"
+          },
+          {
+            "op": "-",
+            "text": "dal lunedì al venerdì dalle 8:30 alle 14:30"
+          },
+          {
+            "op": "-",
+            "text": "Preventivatore Pubblico"
+          },
+          {
+            "op": "-",
+            "text": "Numero Verde: 800 48 66 61"
+          },
+          {
+            "op": "-",
+            "text": "dal Lunedì al Venerdì dalle 8:30 alle 14:30"
+          },
+          {
+            "op": "-",
+            "text": "per chiamate dall'estero"
+          },
+          {
+            "op": "-",
+            "text": ":"
+          },
+          {
+            "op": "-",
+            "text": "+39 06 9435 8604"
+          },
+          {
+            "op": "-",
+            "text": "© IVASS | C.F. 97730600588"
+          },
+          {
+            "op": "-",
+            "text": "✕"
+          },
+          {
+            "op": "-",
+            "text": "Informativa sui cookie:"
+          },
+          {
+            "op": "-",
+            "text": "L'IVASS utilizza cookie tecnici e di terze parti per il funzionamento del sito: per maggiori informazioni e per sapere come abilitarli in modo selettivo leggere"
+          },
+          {
+            "op": "-",
+            "text": "l'informativa sulla privacy"
+          },
+          {
+            "op": "-",
+            "text": ". Utilizzare uno dei seguenti pulsanti per esprimere la propria preferenza. Se si clicca su “Chiudi/Rifiuta tutti i cookie” saranno attivati i soli cookie tecnici interni al sito."
+          },
+          {
+            "op": "-",
+            "text": "Accetta tutti i cookie"
+          },
+          {
+            "op": "-",
+            "text": "Preferenze cookie"
+          },
+          {
+            "op": "-",
+            "text": "Chiudi/Rifiuta tutti i cookie non necessari"
+          },
+          {
+            "op": "-",
+            "text": "go to"
+          },
+          {
+            "op": "-",
+            "text": "english version"
+          },
+          {
+            "op": "-",
+            "text": "✕"
+          },
+          {
+            "op": "-",
+            "text": "About this site's cookies:"
+          },
+          {
+            "op": "-",
+            "text": "IVASS uses technical and third-party cookies for the operation of the site: for more information and to know how to selectively enable cookies, read the"
+          },
+          {
+            "op": "-",
+            "text": "Privacy Policy"
+          },
+          {
+            "op": "-",
+            "text": "."
+          },
+          {
+            "op": "-",
+            "text": "Click on one of the buttons below to express your preference. If you click \"Close/Reject all cookies\", only the internal technical cookies of the site will be activated."
+          },
+          {
+            "op": "-",
+            "text": "Accept all cookies"
+          },
+          {
+            "op": "-",
+            "text": "Go to cookie preferences"
+          },
+          {
+            "op": "-",
+            "text": "Close/Reject all non-essential cookies"
+          },
+          {
+            "op": "-",
+            "text": "leggi la"
+          },
+          {
+            "op": "-",
+            "text": "versione italiana"
+          },
+          {
+            "op": "+",
+            "text": "Request Rejected"
+          },
+          {
+            "op": "+",
+            "text": "The requested URL was rejected. Please consult with your administrator."
+          },
+          {
+            "op": "+",
+            "text": "Your support ID is: 13785125835708115947"
+          },
+          {
+            "op": "+",
+            "text": "[Go Back]"
+          }
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-12-16T16:45:38+00:00",
+      "id": "ivass-dora",
+      "name": "IVASS - DORA (Operatori)",
+      "url": "https://www.ivass.it/operatori/dora/index.html",
+      "type": "page",
+      "status": "changed",
+      "previous_hash": "4cfb69b12bddea49a282dfbebc915ee03119c5ee5e3860746e0806131a38a869",
+      "new_hash": "310349bf8d1c101faf389118c8d3ba4d8c04903367aa5410f9a8e8a68e99ad9e",
+      "diff": {
+        "added": 4,
+        "removed": 160,
+        "summary": "+4 aggiunte, -160 rimosse",
+        "truncated": false,
+        "lines": [
+          {
+            "op": "-",
+            "text": "IVASS - Regolamento DORA - Informazioni per gli Operatori"
+          },
+          {
+            "op": "-",
+            "text": "torna alla home page"
+          },
+          {
+            "op": "-",
+            "text": "MENU DI NAVIGAZIONE"
+          },
+          {
+            "op": "-",
+            "text": "Strumenti"
+          },
+          {
+            "op": "-",
+            "text": "English version"
+          },
+          {
+            "op": "-",
+            "text": "EN"
+          },
+          {
+            "op": "-",
+            "text": "Cerca nel sito"
+          },
+          {
+            "op": "-",
+            "text": "L'IVASS in prospettiva"
+          },
+          {
+            "op": "-",
+            "text": "Per i consumatori"
+          },
+          {
+            "op": "-",
+            "text": "Per imprese e intermediari"
+          },
+          {
+            "op": "-",
+            "text": "Informazioni"
+          },
+          {
+            "op": "-",
+            "text": "Chi siamo"
+          },
+          {
+            "op": "-",
+            "text": "Normativa"
+          },
+          {
+            "op": "-",
+            "text": "Pubblicazioni e statistiche"
+          },
+          {
+            "op": "-",
+            "text": "Media"
+          },
+          {
+            "op": "-",
+            "text": "sei qui:"
+          },
+          {
+            "op": "-",
+            "text": "Home"
+          },
+          {
+            "op": "-",
+            "text": "Per imprese e intermediari"
+          },
+          {
+            "op": "-",
+            "text": "Regolamento DORA - Informazioni per gli Operatori"
+          },
+          {
+            "op": "-",
+            "text": "Regolamento DORA - Informazioni per gli Operatori"
+          },
+          {
+            "op": "-",
+            "text": "Il Regolamento (UE) 2022/2554 del Parlamento europeo e del Consiglio del 14 dicembre 2022 relativo alla resilienza operativa digitale per il settore finanziario (Digital Operational Resilience Act - DORA), applicabile dal 17 gennaio 2025, istituisce un quadro comune per la gestione dei rischi associati alle information e communication technologies (ICT)."
+          },
+          {
+            "op": "-",
+            "text": "Il regolamento e i conseguenti atti applicativi (Implementing Technical Standard e Regulatory Technical Standard) prevedono numerosi adempimenti tecnico-amministrativi a carico delle entità finanziarie e delle Autorità nazionali."
+          },
+          {
+            "op": "-",
+            "text": "Per quanto riguarda il settore assicurativo sono soggetti alla disciplina DORA le imprese di assicurazione e di riassicurazione soggette a Solvency II e gli intermediari di assicurazione e di riassicurazione nonché gli intermediari a titolo accessorio che non sono microimprese o piccole o medie imprese (con numero di dipendenti pari o superiore a 250 e fatturato annuo superiore a 50 milioni di euro o un bilancio annuo superiore a 43 milioni di euro)."
+          },
+          {
+            "op": "-",
+            "text": "In questa pagina sono riportate le comunicazioni agli operatori assicurativi emanate dall’IVASS, la normativa europea e nazionale di riferimento e la documentazione operativa per la trasmissione delle segnalazioni obbligatorie ai fini DORA."
+          },
+          {
+            "op": "-",
+            "text": "Ultimo aggiornamento"
+          },
+          {
+            "op": "-",
+            "text": "19 marzo 2025"
+          },
+          {
+            "op": "-",
+            "text": "Condividi su:"
+          },
+          {
+            "op": "-",
+            "text": "Facebook"
+          },
+          {
+            "op": "-",
+            "text": "Twitter"
+          },
+          {
+            "op": "-",
+            "text": "Linkedin"
+          },
+          {
+            "op": "-",
+            "text": "e-mail"
+          },
+          {
+            "op": "-",
+            "text": "COMUNICAZIONI DELL'IVASS"
+          },
+          {
+            "op": "-",
+            "text": "Lettera al mercato del 07/03/2025"
+          },
+          {
+            "op": "-",
+            "text": "PDF"
+          },
+          {
+            "op": "-",
+            "text": "358.4 KB"
+          },
+          {
+            "op": "-",
+            "text": "Segnalazione DORA - Registro delle informazioni"
+          },
+          {
+            "op": "-",
+            "text": "Lettera al mercato del 14/02/2025"
+          },
+          {
+            "op": "-",
+            "text": "pdf"
+          },
+          {
+            "op": "-",
+            "text": "323.3 KB"
+          },
+          {
+            "op": "-",
+            "text": "Segnalazioni dei gravi incidenti informatici e delle minacce informatiche ai sensi del Regolamento UE 2022/2054 (DORA)"
+          },
+          {
+            "op": "-",
+            "text": "DORA modello segnalazione incidenti"
+          },
+          {
+            "op": "-",
+            "text": "xlsx"
+          },
+          {
+            "op": "-",
+            "text": "127.9 KB"
+          },
+          {
+            "op": "-",
+            "text": "Lettera al mercato del 14 febbraio 2025"
+          },
+          {
+            "op": "-",
+            "text": "DORA modello segnalazione minacce informatiche"
+          },
+          {
+            "op": "-",
+            "text": "xlsx"
+          },
+          {
+            "op": "-",
+            "text": "65.7 KB"
+          },
+          {
+            "op": "-",
+            "text": "Lettera al mercato del 14 febbraio 2025"
+          },
+          {
+            "op": "-",
+            "text": "NORMATIVA DI RIFERIMENTO UE"
+          },
+          {
+            "op": "-",
+            "text": "Regolamento 2022/2554 (DORA)"
+          },
+          {
+            "op": "-",
+            "text": "(Link esterno)"
+          },
+          {
+            "op": "-",
+            "text": "Regolamento (UE) 2022/2554 del Parlamento europeo e del Consiglio del 14 dicembre 2022 relativo alla resilienza operativa digitale per il settore finanziario"
+          },
+          {
+            "op": "-",
+            "text": "Regolamento di Esecuzione (UE) 2024/2956 della commissione del 29 novembre 2024"
+          },
+          {
+            "op": "-",
+            "text": "(Link esterno)"
+          },
+          {
+            "op": "-",
+            "text": "Regolamento che stabilisce norme tecniche di attuazione per l'applicazione del regolamento (UE) 2022/2554 del Parlamento europeo e del Consiglio per quanto riguarda i modelli standard in relazione al registro delle informazioni"
+          },
+          {
+            "op": "-",
+            "text": "EBA - Reporting framework e controlli (solo in inglese)"
+          },
+          {
+            "op": "-",
+            "text": "(Link esterno)"
+          },
+          {
+            "op": "-",
+            "text": "File di esempio reporting (solo in inglese)"
+          },
+          {
+            "op": "-",
+            "text": "(Link esterno)"
+          },
+          {
+            "op": "-",
+            "text": "Decisione dell'EBA, EIOPA e ESMA dell'8 novembre 2024 (solo in inglese)"
+          },
+          {
+            "op": "-",
+            "text": "(Link esterno)"
+          },
+          {
+            "op": "-",
+            "text": "Decisione sul reporting delle Autorità competenti alle ESA delle informazioni necessarie per la designazione dei fornitori terze parti critici di servizi ICT (articolo 31(1)(a) di DORA)"
+          },
+          {
+            "op": "-",
+            "text": "DOCUMENTAZIONE OPERATIVA"
+          },
+          {
+            "op": "-",
+            "text": "Piattaforma Infostat per la trasmissione all'IVASS delle segnalazioni di vigilanza e statistiche"
+          },
+          {
+            "op": "-",
+            "text": "(Link esterno)"
+          },
+          {
+            "op": "-",
+            "text": "Manuale utente Infostat"
+          },
+          {
+            "op": "-",
+            "text": "pdf"
+          },
+          {
+            "op": "-",
+            "text": "1.1 MB"
+          },
+          {
+            "op": "-",
+            "text": "Modulo accreditamento Infostat"
+          },
+          {
+            "op": "-",
+            "text": "docx"
+          },
+          {
+            "op": "-",
+            "text": "115.9 KB"
+          },
+          {
+            "op": "-",
+            "text": "Navigazione"
+          },
+          {
+            "op": "-",
+            "text": "vai al livello superiore"
+          },
+          {
+            "op": "-",
+            "text": "Per imprese e intermediari"
+          },
+          {
+            "op": "-",
+            "text": "Footer"
+          },
+          {
+            "op": "-",
+            "text": "IVASS"
+          },
+          {
+            "op": "-",
+            "text": "Istituto per la Vigilanza sulle Assicurazioni"
+          },
+          {
+            "op": "-",
+            "text": "via del Quirinale 21"
+          },
+          {
+            "op": "-",
+            "text": "00187 Roma"
+          },
+          {
+            "op": "-",
+            "text": "Tel"
+          },
+          {
+            "op": "-",
+            "text": ": +39 06 421331"
+          },
+          {
+            "op": "-",
+            "text": "e-mail"
+          },
+          {
+            "op": "-",
+            "text": ":"
+          },
+          {
+            "op": "-",
+            "text": "email@ivass.it"
+          },
+          {
+            "op": "-",
+            "text": "PEC"
+          },
+          {
+            "op": "-",
+            "text": ":"
+          },
+          {
+            "op": "-",
+            "text": "ivass@pec.ivass.it"
+          },
+          {
+            "op": "-",
+            "text": "Contatti"
+          },
+          {
+            "op": "-",
+            "text": "Servizi online con accesso SPID"
+          },
+          {
+            "op": "-",
+            "text": "Lavorare in IVASS"
+          },
+          {
+            "op": "-",
+            "text": "Amministrazione trasparente"
+          },
+          {
+            "op": "-",
+            "text": "Social media policy (PDF)"
+          },
+          {
+            "op": "-",
+            "text": "Dichiarazione di accessibilità"
+          },
+          {
+            "op": "-",
+            "text": "Open Data - Metadati Agid (RDF)"
+          },
+          {
+            "op": "-",
+            "text": "Informazioni Legali"
+          },
+          {
+            "op": "-",
+            "text": "Privacy"
+          },
+          {
+            "op": "-",
+            "text": "Disclaimer"
+          },
+          {
+            "op": "-",
+            "text": "Copyright"
+          },
+          {
+            "op": "-",
+            "text": "Preferenze cookie"
+          },
+          {
+            "op": "-",
+            "text": "Seguici su"
+          },
+          {
+            "op": "-",
+            "text": "Instagram"
+          },
+          {
+            "op": "-",
+            "text": "LinkedIn"
+          },
+          {
+            "op": "-",
+            "text": "X"
+          },
+          {
+            "op": "-",
+            "text": "Newsletter"
+          },
+          {
+            "op": "-",
+            "text": "E-mail Alert"
+          },
+          {
+            "op": "-",
+            "text": "YouTube"
+          },
+          {
+            "op": "-",
+            "text": "Flickr"
+          },
+          {
+            "op": "-",
+            "text": "RSS"
+          },
+          {
+            "op": "-",
+            "text": "Siti d'interesse"
+          },
+          {
+            "op": "-",
+            "text": "(link esterni)"
+          },
+          {
+            "op": "-",
+            "text": "Banca d’Italia"
+          },
+          {
+            "op": "-",
+            "text": "Arbitro Assicurativo (AAS)"
+          },
+          {
+            "op": "-",
+            "text": "Consob"
+          },
+          {
+            "op": "-",
+            "text": "AGCM"
+          },
+          {
+            "op": "-",
+            "text": "COVIP"
+          },
+          {
+            "op": "-",
+            "text": "Ministero dell'Economia e delle Finanze"
+          },
+          {
+            "op": "-",
+            "text": "Comitato per l'Educazione Finanziaria"
+          },
+          {
+            "op": "-",
+            "text": "Ministero delle Imprese e del Made in Italy"
+          },
+          {
+            "op": "-",
+            "text": "EIOPA - European Insurance and Occupational Pensions Authority"
+          },
+          {
+            "op": "-",
+            "text": "IAIS - International Association of Insurance Supervisors"
+          },
+          {
+            "op": "-",
+            "text": "Ania"
+          },
+          {
+            "op": "-",
+            "text": "Consap"
+          },
+          {
+            "op": "-",
+            "text": "Numeri di contatto"
+          },
+          {
+            "op": "-",
+            "text": "Contact Center Polizze CAT-NAT"
+          },
+          {
+            "op": "-",
+            "text": "Numero Verde: 800 48 66 61"
+          },
+          {
+            "op": "-",
+            "text": "dal Lunedì al Venerdì dalle 8:30 alle 14:30"
+          },
+          {
+            "op": "-",
+            "text": "per chiamate dall'estero"
+          },
+          {
+            "op": "-",
+            "text": ":"
+          },
+          {
+            "op": "-",
+            "text": "+39 06 9435 8604"
+          },
+          {
+            "op": "-",
+            "text": "Contact Center Intermediari"
+          },
+          {
+            "op": "-",
+            "text": "+39 06 404 14 680"
+          },
+          {
+            "op": "-",
+            "text": "dal lunedì al venerdì dalle 8:30 alle 14:30"
+          },
+          {
+            "op": "-",
+            "text": "Preventivatore Pubblico"
+          },
+          {
+            "op": "-",
+            "text": "Numero Verde: 800 48 66 61"
+          },
+          {
+            "op": "-",
+            "text": "dal Lunedì al Venerdì dalle 8:30 alle 14:30"
+          },
+          {
+            "op": "-",
+            "text": "per chiamate dall'estero"
+          },
+          {
+            "op": "-",
+            "text": ":"
+          },
+          {
+            "op": "-",
+            "text": "+39 06 9435 8604"
+          },
+          {
+            "op": "-",
+            "text": "© IVASS | C.F. 97730600588"
+          },
+          {
+            "op": "-",
+            "text": "✕"
+          },
+          {
+            "op": "-",
+            "text": "Informativa sui cookie:"
+          },
+          {
+            "op": "-",
+            "text": "L'IVASS utilizza cookie tecnici e di terze parti per il funzionamento del sito: per maggiori informazioni e per sapere come abilitarli in modo selettivo leggere"
+          },
+          {
+            "op": "-",
+            "text": "l'informativa sulla privacy"
+          },
+          {
+            "op": "-",
+            "text": ". Utilizzare uno dei seguenti pulsanti per esprimere la propria preferenza. Se si clicca su “Chiudi/Rifiuta tutti i cookie” saranno attivati i soli cookie tecnici interni al sito."
+          },
+          {
+            "op": "-",
+            "text": "Accetta tutti i cookie"
+          },
+          {
+            "op": "-",
+            "text": "Preferenze cookie"
+          },
+          {
+            "op": "-",
+            "text": "Chiudi/Rifiuta tutti i cookie non necessari"
+          },
+          {
+            "op": "-",
+            "text": "go to"
+          },
+          {
+            "op": "-",
+            "text": "english version"
+          },
+          {
+            "op": "-",
+            "text": "✕"
+          },
+          {
+            "op": "-",
+            "text": "About this site's cookies:"
+          },
+          {
+            "op": "-",
+            "text": "IVASS uses technical and third-party cookies for the operation of the site: for more information and to know how to selectively enable cookies, read the"
+          },
+          {
+            "op": "-",
+            "text": "Privacy Policy"
+          },
+          {
+            "op": "-",
+            "text": "."
+          },
+          {
+            "op": "-",
+            "text": "Click on one of the buttons below to express your preference. If you click \"Close/Reject all cookies\", only the internal technical cookies of the site will be activated."
+          },
+          {
+            "op": "-",
+            "text": "Accept all cookies"
+          },
+          {
+            "op": "-",
+            "text": "Go to cookie preferences"
+          },
+          {
+            "op": "-",
+            "text": "Close/Reject all non-essential cookies"
+          },
+          {
+            "op": "-",
+            "text": "leggi la"
+          },
+          {
+            "op": "-",
+            "text": "versione italiana"
+          },
+          {
+            "op": "+",
+            "text": "Request Rejected"
+          },
+          {
+            "op": "+",
+            "text": "The requested URL was rejected. Please consult with your administrator."
+          },
+          {
+            "op": "+",
+            "text": "Your support ID is: 11365794684642462877"
+          },
+          {
+            "op": "+",
+            "text": "[Go Back]"
+          }
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-12-16T16:45:32+00:00",
+      "id": "bankit-cyber-norme",
+      "name": "Banca d'Italia - Norme cyber (include DORA)",
+      "url": "https://www.bancaditalia.it/focus/cybersicurezza/norme-cyber/index.html",
+      "type": "page",
+      "status": "changed",
+      "previous_hash": "428ad5849dc7d48ef346fd592c4b7d410c299644d6b5aebf3fbc9147a4d61ef7",
+      "new_hash": "ac9125536c5a9b572986a4f85abdef5059f1e8d19cc2a7fa51f170d9bc98b8aa",
+      "diff": {
+        "added": 0,
+        "removed": 200,
+        "summary": "+0 aggiunte, -200 rimosse (diff troncato a 200 righe)",
+        "truncated": true,
+        "lines": [
+          {
+            "op": "-",
+            "text": "Banca d'Italia - Normativa e linee guida"
+          },
+          {
+            "op": "-",
+            "text": "Vai al contenuto principale"
+          },
+          {
+            "op": "-",
+            "text": "Apri menu di navigazione"
+          },
+          {
+            "op": "-",
+            "text": "Home page"
+          },
+          {
+            "op": "-",
+            "text": "Menu"
+          },
+          {
+            "op": "-",
+            "text": "Chiudi"
+          },
+          {
+            "op": "-",
+            "text": "IT"
+          },
+          {
+            "op": "-",
+            "text": "EN"
+          },
+          {
+            "op": "-",
+            "text": "Go to english version"
+          },
+          {
+            "op": "-",
+            "text": "Chi siamo"
+          },
+          {
+            "op": "-",
+            "text": "Chi siamo"
+          },
+          {
+            "op": "-",
+            "text": "La Banca d'Italia è la banca centrale della Repubblica italiana e persegue finalità d'interesse generale nel settore monetario e finanziario. È parte dell'Eurosistema, composto dalle banche centrali nazionali dell'area euro e dalla Banca centrale europea."
+          },
+          {
+            "op": "-",
+            "text": "Vai alla pagina Chi siamo"
+          },
+          {
+            "op": "-",
+            "text": "Visite a Palazzo Koch"
+          },
+          {
+            "op": "-",
+            "text": "(si apre in una nuova finestra)"
+          },
+          {
+            "op": "-",
+            "text": "In questa sezione"
+          },
+          {
+            "op": "-",
+            "text": "Storia"
+          },
+          {
+            "op": "-",
+            "text": "Funzioni e governance"
+          },
+          {
+            "op": "-",
+            "text": "Organizzazione"
+          },
+          {
+            "op": "-",
+            "text": "Eurosistema"
+          },
+          {
+            "op": "-",
+            "text": "Personale"
+          },
+          {
+            "op": "-",
+            "text": "Lavorare in Banca d'Italia"
+          },
+          {
+            "op": "-",
+            "text": "La Banca d'Italia e la sostenibilità ambientale e sociale"
+          },
+          {
+            "op": "-",
+            "text": "La Banca d'Italia per la cybersicurezza"
+          },
+          {
+            "op": "-",
+            "text": "Etica e prevenzione corruzione"
+          },
+          {
+            "op": "-",
+            "text": "Patrimonio immobiliare della Banca d'Italia"
+          },
+          {
+            "op": "-",
+            "text": "Archivio storico"
+          },
+          {
+            "op": "-",
+            "text": "Biblioteca"
+          },
+          {
+            "op": "-",
+            "text": "Bilancio e situazioni contabili mensili"
+          },
+          {
+            "op": "-",
+            "text": "Procedimenti amministrativi e diritto di accesso"
+          },
+          {
+            "op": "-",
+            "text": "Provvedimenti e accordi con altre autorità"
+          },
+          {
+            "op": "-",
+            "text": "Partecipazioni in Società"
+          },
+          {
+            "op": "-",
+            "text": "Incarichi di consulenza e di collaborazione professionale"
+          },
+          {
+            "op": "-",
+            "text": "Bandi di gara, contratti e fatturazione elettronica"
+          },
+          {
+            "op": "-",
+            "text": "Trasparenza dei dati e delle informazioni sull'organizzazione e sull'attività della Banca d'Italia"
+          },
+          {
+            "op": "-",
+            "text": "Protezione dei dati personali"
+          },
+          {
+            "op": "-",
+            "text": "Vai alla pagina Chi siamo"
+          },
+          {
+            "op": "-",
+            "text": "Link utili"
+          },
+          {
+            "op": "-",
+            "text": "Relazione sulla gestione e sulla sostenibilità"
+          },
+          {
+            "op": "-",
+            "text": "Contatti"
+          },
+          {
+            "op": "-",
+            "text": "Compiti"
+          },
+          {
+            "op": "-",
+            "text": "Compiti"
+          },
+          {
+            "op": "-",
+            "text": "Le principali funzioni della Banca d'Italia sono dirette ad assicurare la stabilità monetaria e la stabilità finanziaria, requisiti indispensabili per un duraturo sviluppo dell'economia."
+          },
+          {
+            "op": "-",
+            "text": "Vai alla pagina Compiti"
+          },
+          {
+            "op": "-",
+            "text": "Vai al podcast \"Centrale\""
+          },
+          {
+            "op": "-",
+            "text": "(si apre in una nuova finestra)"
+          },
+          {
+            "op": "-",
+            "text": "In questa sezione"
+          },
+          {
+            "op": "-",
+            "text": "Attuazione della politica monetaria ed Emergency Liquidity Assistance"
+          },
+          {
+            "op": "-",
+            "text": "Attività sul mercato dei cambi"
+          },
+          {
+            "op": "-",
+            "text": "Riserve in valuta e oro, portafoglio di investimento e servizi di gestione patrimoniale"
+          },
+          {
+            "op": "-",
+            "text": "Emissione euro"
+          },
+          {
+            "op": "-",
+            "text": "Gestione dei sistemi di pagamento"
+          },
+          {
+            "op": "-",
+            "text": "Sorveglianza sui mercati e sul sistema dei pagamenti"
+          },
+          {
+            "op": "-",
+            "text": "Tesoreria"
+          },
+          {
+            "op": "-",
+            "text": "Aste in titoli di Stato e altre operazioni per conto del Tesoro"
+          },
+          {
+            "op": "-",
+            "text": "Ricerca, statistiche e relazioni internazionali"
+          },
+          {
+            "op": "-",
+            "text": "Vigilanza sul sistema bancario e finanziario"
+          },
+          {
+            "op": "-",
+            "text": "Tutela della clientela ed educazione finanziaria"
+          },
+          {
+            "op": "-",
+            "text": "Risoluzione e gestione delle crisi"
+          },
+          {
+            "op": "-",
+            "text": "Supervisione e Normativa Antiriciclaggio"
+          },
+          {
+            "op": "-",
+            "text": "Stabilità finanziaria"
+          },
+          {
+            "op": "-",
+            "text": "Vai alla pagina Compiti"
+          },
+          {
+            "op": "-",
+            "text": "Link utili"
+          },
+          {
+            "op": "-",
+            "text": "Euro Digitale"
+          },
+          {
+            "op": "-",
+            "text": "Portale dei tassi di cambio"
+          },
+          {
+            "op": "-",
+            "text": "(si apre in una nuova finestra)"
+          },
+          {
+            "op": "-",
+            "text": "MilanoHub"
+          },
+          {
+            "op": "-",
+            "text": "Servizi al cittadino"
+          },
+          {
+            "op": "-",
+            "text": "Servizi al cittadino"
+          },
+          {
+            "op": "-",
+            "text": "Qui è possibile accedere ai servizi offerti dalla Banca d'Italia ai cittadini. In ciascuna sezione sono disponibili le informazioni di riferimento ed eventuali moduli."
+          },
+          {
+            "op": "-",
+            "text": "Vai alla pagina Servizi al cittadino"
+          },
+          {
+            "op": "-",
+            "text": "Vai alla piattaforma dei Servizi on line"
+          },
+          {
+            "op": "-",
+            "text": "(si apre in una nuova finestra)"
+          },
+          {
+            "op": "-",
+            "text": "In questa sezione"
+          },
+          {
+            "op": "-",
+            "text": "Presentazione di esposti"
+          },
+          {
+            "op": "-",
+            "text": "Ricorsi all'Arbitro Bancario Finanziario"
+          },
+          {
+            "op": "-",
+            "text": "Accesso ai dati della Centrale dei Rischi"
+          },
+          {
+            "op": "-",
+            "text": "Accesso ai dati della Centrale di allarme interbancaria"
+          },
+          {
+            "op": "-",
+            "text": "Consultazione albi ed elenchi di banche e altri intermediari"
+          },
+          {
+            "op": "-",
+            "text": "Musei e visite"
+          },
+          {
+            "op": "-",
+            "text": "Mostre ed eventi"
+          },
+          {
+            "op": "-",
+            "text": "Pagamento dei vaglia cambiari"
+          },
+          {
+            "op": "-",
+            "text": "Incassi e versamenti in Tesoreria dello Stato"
+          },
+          {
+            "op": "-",
+            "text": "Cambio di banconote e monete"
+          },
+          {
+            "op": "-",
+            "text": "Verifica delle banconote sospette di falsità"
+          },
+          {
+            "op": "-",
+            "text": "Servizi dell'Archivio Storico"
+          },
+          {
+            "op": "-",
+            "text": "Servizi della biblioteca"
+          },
+          {
+            "op": "-",
+            "text": "Vai alla pagina Servizi al cittadino"
+          },
+          {
+            "op": "-",
+            "text": "Link utili"
+          },
+          {
+            "op": "-",
+            "text": "Collezione d'arte"
+          },
+          {
+            "op": "-",
+            "text": "Cosa fare se si viene truffati"
+          },
+          {
+            "op": "-",
+            "text": "Portale dell'educazione finanziaria"
+          },
+          {
+            "op": "-",
+            "text": "(si apre in una nuova finestra)"
+          },
+          {
+            "op": "-",
+            "text": "Pubblicazioni"
+          },
+          {
+            "op": "-",
+            "text": "Pubblicazioni"
+          },
+          {
+            "op": "-",
+            "text": "Le pubblicazioni della Banca d'Italia riflettono le attività svolte dall'Istituto e sono a carattere economico-finanziario, storico e giuridico."
+          },
+          {
+            "op": "-",
+            "text": "Vai alla pagina Pubblicazioni"
+          },
+          {
+            "op": "-",
+            "text": "Agenda delle pubblicazioni"
+          },
+          {
+            "op": "-",
+            "text": "(si apre in una nuova finestra)"
+          },
+          {
+            "op": "-",
+            "text": "In questa sezione"
+          },
+          {
+            "op": "-",
+            "text": "Pubblicazioni istituzionali"
+          },
+          {
+            "op": "-",
+            "text": "Interventi"
+          },
+          {
+            "op": "-",
+            "text": "Ricerca e analisi"
+          },
+          {
+            "op": "-",
+            "text": "Educazione finanziaria"
+          },
+          {
+            "op": "-",
+            "text": "Pubblicazioni BCE"
+          },
+          {
+            "op": "-",
+            "text": "Pubblicazioni statistiche"
+          },
+          {
+            "op": "-",
+            "text": "Pubblicazioni dismesse"
+          },
+          {
+            "op": "-",
+            "text": "Vai alla pagina Pubblicazioni"
+          },
+          {
+            "op": "-",
+            "text": "Modalità di navigazione delle pubblicazioni"
+          },
+          {
+            "op": "-",
+            "text": "Ordinamento categorico"
+          },
+          {
+            "op": "-",
+            "text": "Ordinamento alfabetico"
+          },
+          {
+            "op": "-",
+            "text": "Statistiche"
+          },
+          {
+            "op": "-",
+            "text": "Statistiche"
+          },
+          {
+            "op": "-",
+            "text": "Le ricerche, le analisi empiriche e i confronti internazionali sviluppati in Banca d'Italia si fondano su un vasto patrimonio di statistiche, elaborate e diffuse seguendo i migliori standard internazionali e messe a disposizione del pubblico."
+          },
+          {
+            "op": "-",
+            "text": "Vai alla pagina Statistiche"
+          },
+          {
+            "op": "-",
+            "text": "Vai al Portale delle Statistiche"
+          },
+          {
+            "op": "-",
+            "text": "(si apre in una nuova finestra)"
+          },
+          {
+            "op": "-",
+            "text": "In questa sezione"
+          },
+          {
+            "op": "-",
+            "text": "tematiche"
+          },
+          {
+            "op": "-",
+            "text": "Banche, moneta e istituzioni finanziarie"
+          },
+          {
+            "op": "-",
+            "text": "Mercato finanziario"
+          },
+          {
+            "op": "-",
+            "text": "Conti finanziari, patrimoniali e distributivi"
+          },
+          {
+            "op": "-",
+            "text": "Rapporti con l'Estero"
+          },
+          {
+            "op": "-",
+            "text": "Finanza pubblica"
+          },
+          {
+            "op": "-",
+            "text": "Famiglie"
+          },
+          {
+            "op": "-",
+            "text": "Imprese"
+          },
+          {
+            "op": "-",
+            "text": "Attività economica e prezzi"
+          },
+          {
+            "op": "-",
+            "text": "Sistema dei pagamenti"
+          },
+          {
+            "op": "-",
+            "text": "raccolta dati"
+          },
+          {
+            "op": "-",
+            "text": "Informazioni generali sulla raccolta dati"
+          },
+          {
+            "op": "-",
+            "text": "Segnalazioni creditizie e finanziarie"
+          },
+          {
+            "op": "-",
+            "text": "Centrale dei rischi"
+          },
+          {
+            "op": "-",
+            "text": "Direct reporting e altre statistiche sull'estero"
+          },
+          {
+            "op": "-",
+            "text": "Indagini su famiglie"
+          },
+          {
+            "op": "-",
+            "text": "Indagine triennale derivati"
+          },
+          {
+            "op": "-",
+            "text": "Sistema informativo statistico"
+          },
+          {
+            "op": "-",
+            "text": "servizi"
+          },
+          {
+            "op": "-",
+            "text": "Richiesta elaborazioni personalizzate"
+          },
+          {
+            "op": "-",
+            "text": "Servizio di prima informazione"
+          },
+          {
+            "op": "-",
+            "text": "Flussi di ritorno"
+          },
+          {
+            "op": "-",
+            "text": "Anagrafe Titoli, Servizio di codifica ISIN, Segnalazioni ex Art. 129 TUB e Cartolarizzazioni"
+          },
+          {
+            "op": "-",
+            "text": "Elenco delle Società Veicolo di Cartolarizzazione (SVC)"
+          },
+          {
+            "op": "-",
+            "text": "Collaborazione con altre Istituzioni"
+          },
+          {
+            "op": "-",
+            "text": "Vai alla pagina Statistiche"
+          },
+          {
+            "op": "-",
+            "text": "Link utili"
+          },
+          {
+            "op": "-",
+            "text": "Base Dati Statistica"
+          },
+          {
+            "op": "-",
+            "text": "(si apre in una nuova finestra)"
+          },
+          {
+            "op": "-",
+            "text": "Research Data Center"
+          },
+          {
+            "op": "-",
+            "text": "(si apre in una nuova finestra)"
+          },
+          {
+            "op": "-",
+            "text": "Scrivi a Statistiche"
+          },
+          {
+            "op": "-",
+            "text": "Media"
+          },
+          {
+            "op": "-",
+            "text": "Media"
+          },
+          {
+            "op": "-",
+            "text": "Qui è possibile consultare i contenuti multimediali della Banca d'Italia (audio, video, stampa), le interviste, i comunicati ufficiali, gli approfondimenti e i kit informativi per i media."
+          },
+          {
+            "op": "-",
+            "text": "Vai alla pagina Media"
+          },
+          {
+            "op": "-",
+            "text": "In questa sezione"
+          },
+          {
+            "op": "-",
+            "text": "Notizie"
+          },
+          {
+            "op": "-",
+            "text": "Comunicati Stampa"
+          },
+          {
+            "op": "-",
+            "text": "Approfondimenti"
+          },
+          {
+            "op": "-",
+            "text": "Agenda"
+          },
+          {
+            "op": "-",
+            "text": "Podcast"
+          },
+          {
+            "op": "-",
+            "text": "Comunicati stampa BCE"
+          },
+          {
+            "op": "-",
+            "text": "Interviste"
+          },
+          {
+            "op": "-",
+            "text": "InfoKit"
+          },
+          {
+            "op": "-",
+            "text": "È vero che?"
+          },
+          {
+            "op": "-",
+            "text": "Foto"
+          },
+          {
+            "op": "-",
+            "text": "Video"
+          },
+          {
+            "op": "-",
+            "text": "Vai alla pagina Media"
+          },
+          {
+            "op": "-",
+            "text": "Link utili"
+          },
+          {
+            "op": "-",
+            "text": "E-mail alert"
+          },
+          {
+            "op": "-",
+            "text": "(si apre in una nuova finestra)"
+          },
+          {
+            "op": "-",
+            "text": "Cerca nel sito"
+          },
+          {
+            "op": "-",
+            "text": "|"
+          },
+          {
+            "op": "-",
+            "text": "IT"
+          },
+          {
+            "op": "-",
+            "text": "EN"
+          },
+          {
+            "op": "-",
+            "text": "Go to english version"
+          },
+          {
+            "op": "-",
+            "text": "Home"
+          },
+          {
+            "op": "-",
+            "text": "/"
+          },
+          {
+            "op": "-",
+            "text": "La Banca d'Italia per la cybersicurezza"
+          },
+          {
+            "op": "-",
+            "text": "/"
+          },
+          {
+            "op": "-",
+            "text": "Normativa e linee guida"
+          },
+          {
+            "op": "-",
+            "text": "Normativa e linee guida"
+          },
+          {
+            "op": "-",
+            "text": "Condividi"
+          },
+          {
+            "op": "-",
+            "text": "Stampa la pagina"
+          },
+          {
+            "op": "-",
+            "text": "La Banca d'Italia è impegnata nei maggiori consessi internazionali e supporta gli organismi competenti e le autorità nazionali ed europee per contribuire alla definizione di linee guida, standard e regole armonizzate per la prevenzione e mitigazione dei rischi cibernetici nel settore finanziario."
+          },
+          {
+            "op": "-",
+            "text": "Gli obiettivi"
+          },
+          {
+            "op": "-",
+            "text": "Un efficace contrasto della minaccia cibernetica passa attraverso numerosi presidi e difese che i singoli operatori devono mettere in campo, sia all'interno della propria organizzazione sia in riferimento ai servizi forniti da terze parti (ad es. servizi ICT). In entrambi i casi, è responsabilità dei singoli operatori - banche, infrastrutture di mercato e altre istituzioni finanziarie - garantire la sicurezza dei sistemi utilizzati e la continuità dei servizi offerti."
+          },
+          {
+            "op": "-",
+            "text": "Per sostenere il raggiungimento di un adeguato livello di preparazione da parte degli operatori sono importanti regole e linee guida in tema di: politiche di governance e strategie aziendali; definizione di ruoli, responsabilità e sistemi di controllo; implementazione di misure efficaci di rilevazione, prevenzione e contrasto dei rischi e delle minacce; predisposizione di adeguate misure di continuità operativa; assegnazione di risorse adeguate e aggiornate; azioni volte a innalzare le conoscenze e la consapevolezza del personale."
+          },
+          {
+            "op": "-",
+            "text": "Le regole sono importanti anche per consentire al sistema finanziario di sviluppare misure di prevenzione e di risposta condivise per far fronte agli impatti sistemici su più paesi. Tali risposte necessitano di sistemi armonizzati e tempestivi di segnalazione, rilevazione e condivisione dei maggiori incidenti e attacchi agli operatori e la realizzazione di metriche armonizzate."
+          },
+          {
+            "op": "-",
+            "text": "I principi e le linee guida a livello internazionale"
+          },
+          {
+            "op": "-",
+            "text": "Il tema della cybersicurezza è affrontato in numerose sedi di cooperazione internazionale (vedi pag."
+          },
+          {
+            "op": "-",
+            "text": "Cooperazione istituzionale e dialogo con il mercato"
+          },
+          {
+            "op": "-",
+            "text": "). In ambito FSB, i lavori sono volti ad armonizzare le prassi di gestione del rischio cibernetico, la sua rilevazione e misurazione (ad es. con la realizzazione di schemi di segnalazione degli incidenti informatici) e la gestione del rischio delle terze parti. In ambito G7, il"
+          },
+          {
+            "op": "-",
+            "text": "Cyber Expert Group"
+          },
+          {
+            "op": "-",
+            "text": "(CEG) definisce principi di alto livello in tema di rischio cibernetico per le autorità e gli operatori finanziari, i \"G7"
+          },
+          {
+            "op": "-",
+            "text": "Fundamental Elements"
+          },
+          {
+            "op": "-",
+            "text": "\" (vedi raccolta a fondo pagina). Il CEG inoltre sviluppa metodologie e protocolli per facilitare il coordinamento e la comunicazione tra le Autorità finanziarie e gli operatori in caso di gravi incidenti. Presso la"
+          },
+          {
+            "op": "-",
+            "text": "Banca dei Regolamenti Internazionali"
+          },
+          {
+            "op": "-",
+            "text": "(BRI) le azioni sono volte a rafforzare la resilienza cibernetica delle infrastrutture dei mercati finanziari, ad esempio con la pubblicazione della \""
+          },
+          {
+            "op": "-",
+            "text": "Guidance on cyber resilience for financial market infrastructures"
+          },
+          {
+            "op": "-",
+            "text": "\"."
+          }
+        ]
+      }
+    },
     {
       "timestamp": "2026-12-15T00:43:37+00:00",
       "id": "eur-lex-2022-2554",
