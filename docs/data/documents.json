@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-16T16:49:21+00:00",
+  "last_scan": "2026-12-17T12:33:20+00:00",
   "total_tracked": 60,
   "items": [
     {
@@ -9,10 +9,10 @@
       "type": "page",
       "category": "DORA - EU",
       "hash": "a7adaf7991f30503c7e6716a78240e38645797e888f6f1ffff1c55995bb49c8a",
-      "size": 62485,
+      "size": 62479,
       "content_type": "text/html",
       "first_seen": "2026-07-07T16:20:49+00:00",
-      "last_check": "2026-12-16T16:45:43+00:00",
+      "last_check": "2026-12-17T12:29:25+00:00",
       "last_modified": "2026-11-06T13:49:28+00:00",
       "last_status": "unchanged"
     },
@@ -23,10 +23,10 @@
       "type": "page",
       "category": "DORA - EU",
       "hash": "4dfdc352a5a7476fa0e63c0fcecb430520db42bc624dce9ff6091ef1dd097995",
-      "size": 136067,
+      "size": 136069,
       "content_type": "text/html",
       "first_seen": "2026-07-07T16:20:54+00:00",
-      "last_check": "2026-12-16T16:45:47+00:00",
+      "last_check": "2026-12-17T12:29:27+00:00",
       "last_modified": "2026-11-06T13:49:32+00:00",
       "last_status": "unchanged"
     },
@@ -40,7 +40,7 @@
       "size": 66775,
       "content_type": "text/html",
       "first_seen": "2026-07-07T16:21:07+00:00",
-      "last_check": "2026-12-16T16:46:00+00:00",
+      "last_check": "2026-12-17T12:29:39+00:00",
       "last_modified": "2026-11-23T17:31:15+00:00",
       "last_status": "unchanged"
     },
@@ -51,10 +51,10 @@
       "type": "page",
       "category": "DORA - EU",
       "hash": "9e9cf0edf780a7fa1a6278da35758fdeaec729b20376c437ea865a1fe2b161b9",
-      "size": 108857,
+      "size": 108861,
       "content_type": "text/html",
       "first_seen": "2026-07-07T16:20:58+00:00",
-      "last_check": "2026-12-16T16:45:51+00:00",
+      "last_check": "2026-12-17T12:29:31+00:00",
       "last_modified": "2026-12-11T22:56:49+00:00",
       "last_status": "unchanged"
     },
@@ -68,7 +68,7 @@
       "size": 80079,
       "content_type": "text/html",
       "first_seen": "2026-07-07T16:21:04+00:00",
-      "last_check": "2026-12-16T16:45:57+00:00",
+      "last_check": "2026-12-17T12:29:35+00:00",
       "last_modified": "2026-11-06T13:49:41+00:00",
       "last_status": "unchanged"
     },
@@ -79,10 +79,10 @@
       "type": "page",
       "category": "DORA - EU",
       "hash": "b144e4488b02da6ee4fd37d2734051abcda811c9f968ab003ebbcdf0523305c1",
-      "size": 72351,
+      "size": 72348,
       "content_type": "text/html",
       "first_seen": "2026-07-07T16:20:56+00:00",
-      "last_check": "2026-12-16T16:45:49+00:00",
+      "last_check": "2026-12-17T12:29:29+00:00",
       "last_modified": "2026-12-09T20:02:23+00:00",
       "last_status": "unchanged"
     },
@@ -92,12 +92,12 @@
       "url": "https://www.bancaditalia.it/focus/cybersicurezza/norme-cyber/index.html",
       "type": "page",
       "category": "DORA - Italia",
-      "hash": "ac9125536c5a9b572986a4f85abdef5059f1e8d19cc2a7fa51f170d9bc98b8aa",
-      "size": 247,
+      "hash": "428ad5849dc7d48ef346fd592c4b7d410c299644d6b5aebf3fbc9147a4d61ef7",
+      "size": 133489,
       "content_type": "text/html",
       "first_seen": "2026-07-07T16:20:37+00:00",
-      "last_check": "2026-12-16T16:45:32+00:00",
-      "last_modified": "2026-12-16T16:45:32+00:00",
+      "last_check": "2026-12-17T12:29:13+00:00",
+      "last_modified": "2026-12-17T12:29:13+00:00",
       "last_status": "changed"
     },
     {
@@ -110,7 +110,7 @@
       "size": 284893,
       "content_type": "text/html",
       "first_seen": "2026-07-07T16:20:41+00:00",
-      "last_check": "2026-12-16T16:45:36+00:00",
+      "last_check": "2026-12-17T12:29:16+00:00",
       "last_modified": "2026-07-11T10:37:31+00:00",
       "last_status": "unchanged"
     },
@@ -120,12 +120,12 @@
       "url": "https://www.ivass.it/operatori/dora/index.html",
       "type": "page",
       "category": "DORA - Italia",
-      "hash": "310349bf8d1c101faf389118c8d3ba4d8c04903367aa5410f9a8e8a68e99ad9e",
-      "size": 247,
+      "hash": "4cfb69b12bddea49a282dfbebc915ee03119c5ee5e3860746e0806131a38a869",
+      "size": 37027,
       "content_type": "text/html",
       "first_seen": "2026-07-07T16:20:43+00:00",
-      "last_check": "2026-12-16T16:45:38+00:00",
-      "last_modified": "2026-12-16T16:45:38+00:00",
+      "last_check": "2026-12-17T12:29:19+00:00",
+      "last_modified": "2026-12-17T12:29:19+00:00",
       "last_status": "changed"
     },
     {
@@ -134,12 +134,12 @@
       "url": "https://www.ivass.it/normativa/internazionale/internazionale-ue/regolamenti-europei/re-2022-2554/index.html",
       "type": "page",
       "category": "DORA - Italia",
-      "hash": "cc854def5c30e1b14aafabe35fec1fad5a7640ea8a52001b1201302960826220",
-      "size": 247,
+      "hash": "6ba3476e185c79463ed6cafc4caf483968302dec03ec60675fe42d92406f0798",
+      "size": 27277,
       "content_type": "text/html",
       "first_seen": "2026-07-07T16:20:46+00:00",
-      "last_check": "2026-12-16T16:45:40+00:00",
-      "last_modified": "2026-12-16T16:45:40+00:00",
+      "last_check": "2026-12-17T12:29:22+00:00",
+      "last_modified": "2026-12-17T12:29:22+00:00",
       "last_status": "changed"
     },
     {
@@ -152,7 +152,7 @@
       "size": 150202,
       "content_type": "text/html",
       "first_seen": "2026-07-07T16:21:13+00:00",
-      "last_check": "2026-12-16T16:46:04+00:00",
+      "last_check": "2026-12-17T12:29:45+00:00",
       "last_modified": "2026-07-15T11:17:55+00:00",
       "last_status": "unchanged"
     },
@@ -166,7 +166,7 @@
       "size": 0,
       "content_type": "text/html",
       "first_seen": "2026-07-07T16:21:00+00:00",
-      "last_check": "2026-12-16T16:45:53+00:00",
+      "last_check": "2026-12-17T12:29:33+00:00",
       "last_modified": "2026-12-15T00:43:37+00:00",
       "last_status": "unchanged"
     },
@@ -180,7 +180,7 @@
       "size": 867441,
       "content_type": "application/pdf",
       "first_seen": "2026-07-07T16:23:44+00:00",
-      "last_check": "2026-12-16T16:48:12+00:00",
+      "last_check": "2026-12-17T12:32:09+00:00",
       "last_modified": "2026-07-07T16:23:44+00:00",
       "last_status": "unchanged"
     },
@@ -194,7 +194,7 @@
       "size": 1842975,
       "content_type": "application/pdf",
       "first_seen": "2026-07-07T16:24:27+00:00",
-      "last_check": "2026-12-16T16:48:54+00:00",
+      "last_check": "2026-12-17T12:32:54+00:00",
       "last_modified": "2026-07-07T16:24:27+00:00",
       "last_status": "unchanged"
     },
@@ -208,7 +208,7 @@
       "size": 848116,
       "content_type": "application/pdf",
       "first_seen": "2026-07-07T16:24:11+00:00",
-      "last_check": "2026-12-16T16:48:43+00:00",
+      "last_check": "2026-12-17T12:32:41+00:00",
       "last_modified": "2026-07-07T16:24:11+00:00",
       "last_status": "unchanged"
     },
@@ -222,7 +222,7 @@
       "size": 581000,
       "content_type": "application/pdf",
       "first_seen": "2026-07-07T16:24:33+00:00",
-      "last_check": "2026-12-16T16:49:00+00:00",
+      "last_check": "2026-12-17T12:32:59+00:00",
       "last_modified": "2026-07-07T16:24:33+00:00",
       "last_status": "unchanged"
     },
@@ -236,7 +236,7 @@
       "size": 1027267,
       "content_type": "application/pdf",
       "first_seen": "2026-07-07T16:24:04+00:00",
-      "last_check": "2026-12-16T16:48:37+00:00",
+      "last_check": "2026-12-17T12:32:34+00:00",
       "last_modified": "2026-07-07T16:24:04+00:00",
       "last_status": "unchanged"
     },
@@ -250,7 +250,7 @@
       "size": 329793,
       "content_type": "application/pdf",
       "first_seen": "2026-09-16T10:59:12+00:00",
-      "last_check": "2026-12-16T16:48:23+00:00",
+      "last_check": "2026-12-17T12:32:19+00:00",
       "last_modified": "2026-09-16T10:59:12+00:00",
       "last_status": "unchanged"
     },
@@ -264,8 +264,22 @@
       "size": 259199,
       "content_type": "application/pdf",
       "first_seen": "2026-07-07T16:22:54+00:00",
-      "last_check": "2026-12-16T16:47:50+00:00",
+      "last_check": "2026-12-17T12:31:44+00:00",
       "last_modified": "2026-07-07T16:22:54+00:00",
+      "last_status": "unchanged"
+    },
+    {
+      "id": "pdf-28216ad05f43",
+      "name": "Decisione dell'EBA, EIOPA e ESMA dell'8 novembre 2024 (solo in inglese) (Link esterno)",
+      "url": "https://www.eba.europa.eu/sites/default/files/2025-01/4105fa1e-2de5-4dd2-9d9a-b89924039636/EBA%20BS%202025%20048%20%28EBA%20DC%20562%20-%20ESA%202024%2022%20-%20Decision%20on%20reporting%20of%20information%20for%20CTPP%20designation_consolidated%29.pdf",
+      "type": "pdf",
+      "category": "Documento PDF",
+      "hash": "ad9fb3728e1805da068e7e86e3a51d2362c7da9469681bdf023b9f5161ac419f",
+      "size": 259199,
+      "content_type": "application/pdf",
+      "first_seen": "2026-07-07T16:21:29+00:00",
+      "last_check": "2026-12-17T12:30:01+00:00",
+      "last_modified": "2026-07-07T16:21:29+00:00",
       "last_status": "unchanged"
     },
     {
@@ -278,7 +292,7 @@
       "size": 90283,
       "content_type": "application/pdf",
       "first_seen": "2026-07-18T07:53:06+00:00",
-      "last_check": "2026-12-16T16:48:25+00:00",
+      "last_check": "2026-12-17T12:32:22+00:00",
       "last_modified": "2026-07-18T07:53:06+00:00",
       "last_status": "unchanged"
     },
@@ -292,9 +306,9 @@
       "size": 239591,
       "content_type": "application/pdf",
       "first_seen": "2026-07-07T16:21:19+00:00",
-      "last_check": "2026-12-16T01:58:14+00:00",
+      "last_check": "2026-12-17T12:29:51+00:00",
       "last_modified": "2026-07-07T16:21:19+00:00",
-      "last_status": "stale"
+      "last_status": "unchanged"
     },
     {
       "id": "pdf-c5000ccbb9d0",
@@ -306,7 +320,7 @@
       "size": 295437,
       "content_type": "application/pdf",
       "first_seen": "2026-07-07T16:22:13+00:00",
-      "last_check": "2026-12-16T16:46:49+00:00",
+      "last_check": "2026-12-17T12:30:42+00:00",
       "last_modified": "2026-07-07T16:22:13+00:00",
       "last_status": "unchanged"
     },
@@ -320,7 +334,7 @@
       "size": 248305,
       "content_type": "application/pdf",
       "first_seen": "2026-07-07T16:21:48+00:00",
-      "last_check": "2026-12-16T16:46:28+00:00",
+      "last_check": "2026-12-17T12:30:21+00:00",
       "last_modified": "2026-07-07T16:21:48+00:00",
       "last_status": "unchanged"
     },
@@ -334,22 +348,8 @@
       "size": 546117,
       "content_type": "application/pdf",
       "first_seen": "2026-07-07T16:22:10+00:00",
-      "last_check": "2026-12-16T16:46:45+00:00",
+      "last_check": "2026-12-17T12:30:38+00:00",
       "last_modified": "2026-07-07T16:22:10+00:00",
-      "last_status": "unchanged"
-    },
-    {
-      "id": "pdf-28216ad05f43",
-      "name": "ESAs Decision on reporting of information for CTPP designation (corrigendum consolidated)",
-      "url": "https://www.eba.europa.eu/sites/default/files/2025-01/4105fa1e-2de5-4dd2-9d9a-b89924039636/EBA%20BS%202025%20048%20%28EBA%20DC%20562%20-%20ESA%202024%2022%20-%20Decision%20on%20reporting%20of%20information%20for%20CTPP%20designation_consolidated%29.pdf",
-      "type": "pdf",
-      "category": "Documento PDF",
-      "hash": "ad9fb3728e1805da068e7e86e3a51d2362c7da9469681bdf023b9f5161ac419f",
-      "size": 259199,
-      "content_type": "application/pdf",
-      "first_seen": "2026-07-07T16:21:29+00:00",
-      "last_check": "2026-12-16T16:46:21+00:00",
-      "last_modified": "2026-07-07T16:21:29+00:00",
       "last_status": "unchanged"
     },
     {
@@ -362,7 +362,7 @@
       "size": 200809,
       "content_type": "application/pdf",
       "first_seen": "2026-07-07T16:21:45+00:00",
-      "last_check": "2026-12-16T16:46:24+00:00",
+      "last_check": "2026-12-17T12:30:17+00:00",
       "last_modified": "2026-07-07T16:21:45+00:00",
       "last_status": "unchanged"
     },
@@ -376,7 +376,7 @@
       "size": 189235,
       "content_type": "application/pdf",
       "first_seen": "2026-07-07T16:21:39+00:00",
-      "last_check": "2026-12-16T16:46:14+00:00",
+      "last_check": "2026-12-17T12:30:11+00:00",
       "last_modified": "2026-07-07T16:21:39+00:00",
       "last_status": "unchanged"
     },
@@ -390,7 +390,7 @@
       "size": 186076,
       "content_type": "application/pdf",
       "first_seen": "2026-07-07T16:23:34+00:00",
-      "last_check": "2026-12-16T16:48:04+00:00",
+      "last_check": "2026-12-17T12:31:59+00:00",
       "last_modified": "2026-07-07T16:23:34+00:00",
       "last_status": "unchanged"
     },
@@ -404,7 +404,7 @@
       "size": 180163,
       "content_type": "application/pdf",
       "first_seen": "2026-07-07T16:22:52+00:00",
-      "last_check": "2026-12-16T16:47:52+00:00",
+      "last_check": "2026-12-17T12:31:46+00:00",
       "last_modified": "2026-07-07T16:22:52+00:00",
       "last_status": "unchanged"
     },
@@ -418,7 +418,7 @@
       "size": 175917,
       "content_type": "application/pdf",
       "first_seen": "2026-07-07T16:23:49+00:00",
-      "last_check": "2026-12-16T16:48:21+00:00",
+      "last_check": "2026-12-17T12:32:17+00:00",
       "last_modified": "2026-07-07T16:23:49+00:00",
       "last_status": "unchanged"
     },
@@ -432,7 +432,7 @@
       "size": 192606,
       "content_type": "application/pdf",
       "first_seen": "2026-07-07T16:22:21+00:00",
-      "last_check": "2026-12-16T16:46:56+00:00",
+      "last_check": "2026-12-17T12:30:49+00:00",
       "last_modified": "2026-07-07T16:22:21+00:00",
       "last_status": "unchanged"
     },
@@ -446,7 +446,7 @@
       "size": 417920,
       "content_type": "application/pdf",
       "first_seen": "2026-08-01T08:24:18+00:00",
-      "last_check": "2026-12-16T16:48:15+00:00",
+      "last_check": "2026-12-17T12:32:12+00:00",
       "last_modified": "2026-08-01T08:24:18+00:00",
       "last_status": "unchanged"
     },
@@ -460,7 +460,7 @@
       "size": 1425243,
       "content_type": "application/pdf",
       "first_seen": "2026-07-07T16:23:13+00:00",
-      "last_check": "2026-12-16T16:47:43+00:00",
+      "last_check": "2026-12-17T12:31:37+00:00",
       "last_modified": "2026-07-07T16:23:13+00:00",
       "last_status": "unchanged"
     },
@@ -474,9 +474,9 @@
       "size": 395740,
       "content_type": "application/pdf",
       "first_seen": "2026-07-07T16:21:22+00:00",
-      "last_check": "2026-12-16T01:58:18+00:00",
+      "last_check": "2026-12-17T12:29:55+00:00",
       "last_modified": "2026-07-07T16:21:22+00:00",
-      "last_status": "stale"
+      "last_status": "unchanged"
     },
     {
       "id": "pdf-6c7e07cee707",
@@ -488,7 +488,7 @@
       "size": 442688,
       "content_type": "application/pdf",
       "first_seen": "2026-07-07T16:22:50+00:00",
-      "last_check": "2026-12-16T16:47:28+00:00",
+      "last_check": "2026-12-17T12:31:21+00:00",
       "last_modified": "2026-07-07T16:22:50+00:00",
       "last_status": "unchanged"
     },
@@ -502,7 +502,7 @@
       "size": 521609,
       "content_type": "application/pdf",
       "first_seen": "2026-09-16T10:58:15+00:00",
-      "last_check": "2026-12-16T16:47:22+00:00",
+      "last_check": "2026-12-17T12:31:15+00:00",
       "last_modified": "2026-09-16T10:58:15+00:00",
       "last_status": "unchanged"
     },
@@ -516,7 +516,7 @@
       "size": 2193671,
       "content_type": "application/pdf",
       "first_seen": "2026-07-07T16:22:28+00:00",
-      "last_check": "2026-12-16T16:47:03+00:00",
+      "last_check": "2026-12-17T12:30:55+00:00",
       "last_modified": "2026-07-07T16:22:28+00:00",
       "last_status": "unchanged"
     },
@@ -530,7 +530,7 @@
       "size": 282593,
       "content_type": "application/pdf",
       "first_seen": "2026-07-07T16:23:47+00:00",
-      "last_check": "2026-12-16T16:48:18+00:00",
+      "last_check": "2026-12-17T12:32:15+00:00",
       "last_modified": "2026-07-07T16:23:47+00:00",
       "last_status": "unchanged"
     },
@@ -544,7 +544,7 @@
       "size": 227028,
       "content_type": "application/pdf",
       "first_seen": "2026-07-07T16:23:52+00:00",
-      "last_check": "2026-12-16T16:48:28+00:00",
+      "last_check": "2026-12-17T12:32:25+00:00",
       "last_modified": "2026-07-07T16:23:52+00:00",
       "last_status": "unchanged"
     },
@@ -558,7 +558,7 @@
       "size": 264090,
       "content_type": "application/pdf",
       "first_seen": "2026-07-07T16:23:41+00:00",
-      "last_check": "2026-12-16T16:48:09+00:00",
+      "last_check": "2026-12-17T12:32:06+00:00",
       "last_modified": "2026-07-07T16:23:41+00:00",
       "last_status": "unchanged"
     },
@@ -572,7 +572,7 @@
       "size": 1013847,
       "content_type": "application/pdf",
       "first_seen": "2026-07-07T16:23:05+00:00",
-      "last_check": "2026-12-16T16:47:36+00:00",
+      "last_check": "2026-12-17T12:31:30+00:00",
       "last_modified": "2026-07-07T16:23:05+00:00",
       "last_status": "unchanged"
     },
@@ -586,7 +586,7 @@
       "size": 599176,
       "content_type": "application/pdf",
       "first_seen": "2026-07-07T16:23:08+00:00",
-      "last_check": "2026-12-16T16:47:39+00:00",
+      "last_check": "2026-12-17T12:31:32+00:00",
       "last_modified": "2026-07-07T16:23:08+00:00",
       "last_status": "unchanged"
     },
@@ -600,7 +600,7 @@
       "size": 2782868,
       "content_type": "application/pdf",
       "first_seen": "2026-07-07T16:22:03+00:00",
-      "last_check": "2026-12-16T16:46:39+00:00",
+      "last_check": "2026-12-17T12:30:32+00:00",
       "last_modified": "2026-07-07T16:22:03+00:00",
       "last_status": "unchanged"
     },
@@ -614,7 +614,7 @@
       "size": 279151,
       "content_type": "application/pdf",
       "first_seen": "2026-07-07T16:24:40+00:00",
-      "last_check": "2026-12-16T16:49:07+00:00",
+      "last_check": "2026-12-17T12:33:06+00:00",
       "last_modified": "2026-07-07T16:24:40+00:00",
       "last_status": "unchanged"
     },
@@ -628,7 +628,7 @@
       "size": 236148,
       "content_type": "application/pdf",
       "first_seen": "2026-07-07T16:24:37+00:00",
-      "last_check": "2026-12-16T16:49:03+00:00",
+      "last_check": "2026-12-17T12:33:03+00:00",
       "last_modified": "2026-07-07T16:24:37+00:00",
       "last_status": "unchanged"
     },
@@ -642,7 +642,7 @@
       "size": 181486,
       "content_type": "application/pdf",
       "first_seen": "2026-07-07T16:24:43+00:00",
-      "last_check": "2026-12-16T16:49:10+00:00",
+      "last_check": "2026-12-17T12:33:09+00:00",
       "last_modified": "2026-07-07T16:24:43+00:00",
       "last_status": "unchanged"
     },
@@ -656,7 +656,7 @@
       "size": 317820,
       "content_type": "application/pdf",
       "first_seen": "2026-07-07T16:24:47+00:00",
-      "last_check": "2026-12-16T16:49:14+00:00",
+      "last_check": "2026-12-17T12:33:13+00:00",
       "last_modified": "2026-07-07T16:24:47+00:00",
       "last_status": "unchanged"
     },
@@ -670,7 +670,7 @@
       "size": 1004871,
       "content_type": "application/pdf",
       "first_seen": "2026-07-07T16:22:45+00:00",
-      "last_check": "2026-12-16T16:47:18+00:00",
+      "last_check": "2026-12-17T12:31:11+00:00",
       "last_modified": "2026-07-07T16:22:45+00:00",
       "last_status": "unchanged"
     },
@@ -684,9 +684,9 @@
       "size": 366965,
       "content_type": "application/pdf",
       "first_seen": "2026-07-07T16:21:26+00:00",
-      "last_check": "2026-12-16T01:58:21+00:00",
+      "last_check": "2026-12-17T12:29:58+00:00",
       "last_modified": "2026-07-07T16:21:26+00:00",
-      "last_status": "stale"
+      "last_status": "unchanged"
     },
     {
       "id": "pdf-bfc82aef4cc7",
@@ -698,7 +698,7 @@
       "size": 376251,
       "content_type": "application/pdf",
       "first_seen": "2026-07-07T16:22:18+00:00",
-      "last_check": "2026-12-16T16:46:53+00:00",
+      "last_check": "2026-12-17T12:30:46+00:00",
       "last_modified": "2026-07-07T16:22:18+00:00",
       "last_status": "unchanged"
     },
@@ -712,7 +712,7 @@
       "size": 329793,
       "content_type": "application/pdf",
       "first_seen": "2026-09-16T10:58:17+00:00",
-      "last_check": "2026-12-16T16:47:25+00:00",
+      "last_check": "2026-12-17T12:31:18+00:00",
       "last_modified": "2026-09-16T10:58:17+00:00",
       "last_status": "unchanged"
     },
@@ -726,7 +726,7 @@
       "size": 246064,
       "content_type": "application/pdf",
       "first_seen": "2026-07-07T16:21:42+00:00",
-      "last_check": "2026-12-16T16:46:18+00:00",
+      "last_check": "2026-12-17T12:30:14+00:00",
       "last_modified": "2026-07-07T16:21:42+00:00",
       "last_status": "unchanged"
     },
@@ -740,7 +740,7 @@
       "size": 1663515,
       "content_type": "application/pdf",
       "first_seen": "2026-07-07T16:23:38+00:00",
-      "last_check": "2026-12-16T16:48:07+00:00",
+      "last_check": "2026-12-17T12:32:02+00:00",
       "last_modified": "2026-07-07T16:23:38+00:00",
       "last_status": "unchanged"
     },
@@ -754,7 +754,7 @@
       "size": 2105850,
       "content_type": "application/pdf",
       "first_seen": "2026-07-07T16:24:53+00:00",
-      "last_check": "2026-12-16T16:49:20+00:00",
+      "last_check": "2026-12-17T12:33:18+00:00",
       "last_modified": "2026-07-07T16:24:53+00:00",
       "last_status": "unchanged"
     },
@@ -768,7 +768,7 @@
       "size": 2812927,
       "content_type": "application/pdf",
       "first_seen": "2026-07-07T16:23:32+00:00",
-      "last_check": "2026-12-16T16:48:02+00:00",
+      "last_check": "2026-12-17T12:31:57+00:00",
       "last_modified": "2026-07-07T16:23:32+00:00",
       "last_status": "unchanged"
     },
@@ -782,7 +782,7 @@
       "size": 437561,
       "content_type": "application/pdf",
       "first_seen": "2026-07-07T16:21:36+00:00",
-      "last_check": "2026-12-16T16:46:11+00:00",
+      "last_check": "2026-12-17T12:30:08+00:00",
       "last_modified": "2026-07-07T16:21:36+00:00",
       "last_status": "unchanged"
     },
@@ -796,7 +796,7 @@
       "size": 169228,
       "content_type": "application/pdf",
       "first_seen": "2026-07-07T16:22:30+00:00",
-      "last_check": "2026-12-16T16:47:05+00:00",
+      "last_check": "2026-12-17T12:30:58+00:00",
       "last_modified": "2026-07-07T16:22:30+00:00",
       "last_status": "unchanged"
     },
@@ -810,7 +810,7 @@
       "size": 1111853,
       "content_type": "application/pdf",
       "first_seen": "2026-07-07T16:23:18+00:00",
-      "last_check": "2026-12-16T16:47:47+00:00",
+      "last_check": "2026-12-17T12:31:42+00:00",
       "last_modified": "2026-07-07T16:23:18+00:00",
       "last_status": "unchanged"
     },
@@ -824,7 +824,7 @@
       "size": 636914,
       "content_type": "application/pdf",
       "first_seen": "2026-07-07T16:22:33+00:00",
-      "last_check": "2026-12-16T16:47:09+00:00",
+      "last_check": "2026-12-17T12:31:01+00:00",
       "last_modified": "2026-07-07T16:22:33+00:00",
       "last_status": "unchanged"
     },
@@ -838,7 +838,7 @@
       "size": 175917,
       "content_type": "application/pdf",
       "first_seen": "2026-07-07T16:21:32+00:00",
-      "last_check": "2026-12-16T16:46:07+00:00",
+      "last_check": "2026-12-17T12:30:04+00:00",
       "last_modified": "2026-07-07T16:21:32+00:00",
       "last_status": "unchanged"
     }
