@@ -1,7 +1,87 @@
 {
-  "last_updated": "2026-12-17T12:33:20+00:00",
-  "total_events": 166,
+  "last_updated": "2026-12-18T12:07:39+00:00",
+  "total_events": 168,
   "events": [
+    {
+      "timestamp": "2026-12-18T12:04:14+00:00",
+      "id": "normattiva-dlgs-23-2025",
+      "name": "Normattiva - D.Lgs. 23/2025 (adeguamento italiano a DORA)",
+      "url": "https://www.normattiva.it/eli/id/2025/03/11/25G00032/ORIGINAL",
+      "type": "page",
+      "status": "changed",
+      "previous_hash": "f331b25d7d3a5d92a8d58c1e466a364812763dfcf31cd7eb6026f74a2dd40949",
+      "new_hash": "9756f7904b7d026c8e8b352bab7e5ed7066ae37ad190b694608e50e87f222dc4",
+      "diff": {
+        "added": 1,
+        "removed": 1,
+        "summary": "+1 aggiunte, -1 rimosse",
+        "truncated": false,
+        "lines": [
+          {
+            "op": " ",
+            "text": "Dichiarazione di accessibilità"
+          },
+          {
+            "op": " ",
+            "text": "dati.normattiva.it"
+          },
+          {
+            "op": "-",
+            "text": "Portale Normattiva, Versione 2.4.5"
+          },
+          {
+            "op": "+",
+            "text": "Portale Normattiva, Versione 2.4.6"
+          },
+          {
+            "op": " ",
+            "text": "torna su"
+          },
+          {
+            "op": " ",
+            "text": "lavori preparatori"
+          }
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-12-18T12:03:57+00:00",
+      "id": "esma-dora",
+      "name": "ESMA - DORA",
+      "url": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/digital-operational-resilience-act-dora",
+      "type": "page",
+      "status": "changed",
+      "previous_hash": "b144e4488b02da6ee4fd37d2734051abcda811c9f968ab003ebbcdf0523305c1",
+      "new_hash": "7e759b8ec323ab4aec3f0be43625e2a283c6f341f001ce6355f2aae724408058",
+      "diff": {
+        "added": 0,
+        "removed": 1,
+        "summary": "+0 aggiunte, -1 rimosse",
+        "truncated": false,
+        "lines": [
+          {
+            "op": " ",
+            "text": "Sanctions and Enforcement"
+          },
+          {
+            "op": " ",
+            "text": "Supervisory Convergence"
+          },
+          {
+            "op": "-",
+            "text": "Toggle submenu"
+          },
+          {
+            "op": " ",
+            "text": "Supervisory Convergence Tools"
+          },
+          {
+            "op": " ",
+            "text": "Enforcement Convergence Initiatives"
+          }
+        ]
+      }
+    },
     {
       "timestamp": "2026-12-17T12:29:22+00:00",
       "id": "ivass-reg-2554",
