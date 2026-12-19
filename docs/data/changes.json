@@ -1,7 +1,65 @@
 {
-  "last_updated": "2026-12-18T12:07:39+00:00",
-  "total_events": 168,
+  "last_updated": "2026-12-19T11:38:06+00:00",
+  "total_events": 169,
   "events": [
+    {
+      "timestamp": "2026-12-19T11:34:07+00:00",
+      "id": "eiopa-dora",
+      "name": "EIOPA - DORA",
+      "url": "https://www.eiopa.europa.eu/digital-operational-resilience-act-dora_en",
+      "type": "page",
+      "status": "changed",
+      "previous_hash": "9e9cf0edf780a7fa1a6278da35758fdeaec729b20376c437ea865a1fe2b161b9",
+      "new_hash": "58812817f66495fa16bd4ae41e948721d452b88ce47f4b161aef567ed8590048",
+      "diff": {
+        "added": 1,
+        "removed": 1,
+        "summary": "+1 aggiunte, -1 rimosse",
+        "truncated": false,
+        "lines": [
+          {
+            "op": " ",
+            "text": "Risk-free interest rate term structures"
+          },
+          {
+            "op": " ",
+            "text": "Symmetric adjustment of the equity capital charge"
+          },
+          {
+            "op": "+",
+            "text": "Supervisory reporting"
+          },
+          {
+            "op": " ",
+            "text": "Supervisory reporting - DPM and XBRL"
+          },
+          {
+            "op": " ",
+            "text": "Insurance statistics"
+          },
+          {
+            "op": " ",
+            "text": "Insurance Risk Dashboard"
+          },
+          {
+            "op": " ",
+            "text": "Occupational pensions risk dashboard"
+          },
+          {
+            "op": "-",
+            "text": "Supervisory reporting"
+          },
+          {
+            "op": " ",
+            "text": "Registers, lists and databases"
+          },
+          {
+            "op": " ",
+            "text": "ESAs financial education repository"
+          }
+        ]
+      }
+    },
     {
       "timestamp": "2026-12-18T12:04:14+00:00",
       "id": "normattiva-dlgs-23-2025",
