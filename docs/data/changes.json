@@ -1,7 +1,55 @@
 {
-  "last_updated": "2026-12-20T11:55:41+00:00",
-  "total_events": 170,
+  "last_updated": "2026-12-21T14:28:43+00:00",
+  "total_events": 172,
   "events": [
+    {
+      "timestamp": "2026-12-21T14:24:48+00:00",
+      "id": "eur-lex-2022-2554",
+      "name": "EUR-Lex - Regolamento (UE) 2022/2554 DORA",
+      "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32022R2554",
+      "type": "page",
+      "status": "changed",
+      "previous_hash": "82f203847992607b4d1e90245fe0ed4a37c68262b927950aa47264c158703851",
+      "new_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "timestamp": "2026-12-21T14:24:45+00:00",
+      "id": "esma-dora",
+      "name": "ESMA - DORA",
+      "url": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/digital-operational-resilience-act-dora",
+      "type": "page",
+      "status": "changed",
+      "previous_hash": "7e759b8ec323ab4aec3f0be43625e2a283c6f341f001ce6355f2aae724408058",
+      "new_hash": "b144e4488b02da6ee4fd37d2734051abcda811c9f968ab003ebbcdf0523305c1",
+      "diff": {
+        "added": 1,
+        "removed": 0,
+        "summary": "+1 aggiunte, -0 rimosse",
+        "truncated": false,
+        "lines": [
+          {
+            "op": " ",
+            "text": "Sanctions and Enforcement"
+          },
+          {
+            "op": " ",
+            "text": "Supervisory Convergence"
+          },
+          {
+            "op": "+",
+            "text": "Toggle submenu"
+          },
+          {
+            "op": " ",
+            "text": "Supervisory Convergence Tools"
+          },
+          {
+            "op": " ",
+            "text": "Enforcement Convergence Initiatives"
+          }
+        ]
+      }
+    },
     {
       "timestamp": "2026-12-20T11:52:09+00:00",
       "id": "eur-lex-2022-2554",
