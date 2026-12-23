@@ -1,7 +1,445 @@
 {
-  "last_updated": "2026-12-22T13:38:49+00:00",
-  "total_events": 172,
+  "last_updated": "2026-12-23T13:15:43+00:00",
+  "total_events": 175,
   "events": [
+    {
+      "timestamp": "2026-12-23T13:12:46+00:00",
+      "id": "pdf-3b9b4e248815",
+      "name": "Decision of the ESAs BoA on the designation of InterXion HeadQuarters B.V. as an ICT third-party service provider critical for financial entities",
+      "url": "https://www.eba.europa.eu/sites/default/files/2026-12/3997cd18-7211-4774-8e62-d5b14ea4b892/BoA%20DORA%20case.pdf",
+      "type": "pdf",
+      "status": "new",
+      "previous_hash": null,
+      "new_hash": "0a39004202681d005363a256cf191768b3404eece7da6940585c33a1aebf0fb4",
+      "diff": {
+        "added": 76,
+        "removed": 0,
+        "summary": "Nuovo PDF (anteprima del contenuto)",
+        "truncated": true,
+        "lines": [
+          {
+            "op": "+",
+            "text": "BoA-D-2026-3"
+          },
+          {
+            "op": "+",
+            "text": "D E C I S I O N"
+          },
+          {
+            "op": "+",
+            "text": "given by"
+          },
+          {
+            "op": "+",
+            "text": "the BOARD OF APPEAL"
+          },
+          {
+            "op": "+",
+            "text": "OF THE EUROPEAN SUPERVISORY AUTHORITIES"
+          },
+          {
+            "op": "+",
+            "text": "on the designation of InterXion HeadQuarters B.V. as an ICT third-party service provider"
+          },
+          {
+            "op": "+",
+            "text": "critical for financial entities (critical ICT third-party service provider)"
+          },
+          {
+            "op": "+",
+            "text": "in the appeal case brought by"
+          },
+          {
+            "op": "+",
+            "text": "InterXion HeadQuarters B.V., acting for and on behalf of InterXion HeadQuarters B.V. and"
+          },
+          {
+            "op": "+",
+            "text": "its subsidiaries (DLR)"
+          },
+          {
+            "op": "+",
+            "text": "[Appellant]"
+          },
+          {
+            "op": "+",
+            "text": "against"
+          },
+          {
+            "op": "+",
+            "text": "The European Banking Authority (EBA), the European Insurance and Occupational Pensions"
+          },
+          {
+            "op": "+",
+            "text": "Authority (EIOPA), and the European Securities and Markets Authority (ESMA) (ESAs)"
+          },
+          {
+            "op": "+",
+            "text": "[Respondent]"
+          },
+          {
+            "op": "+",
+            "text": "APPEAL under Article 60 of Regulation (EU) No 1093/2010, Regulation (EU) No"
+          },
+          {
+            "op": "+",
+            "text": "1094/2010 and Regulation (EU) No 1095/2010 of the European Parliament and"
+          },
+          {
+            "op": "+",
+            "text": "of the Council (the “ESAs Regulations”)"
+          },
+          {
+            "op": "+",
+            "text": "Board of Appeal"
+          },
+          {
+            "op": "+",
+            "text": "Michele Siri (President and Co-Rapporteur)"
+          },
+          {
+            "op": "+",
+            "text": "Margarida Lima Rego (Vice President)"
+          },
+          {
+            "op": "+",
+            "text": "Gerben Everts"
+          },
+          {
+            "op": "+",
+            "text": "Christos Gortsos (Co-Rapporteur)"
+          },
+          {
+            "op": "+",
+            "text": "Genevieve Helleringer"
+          },
+          {
+            "op": "+",
+            "text": "Carsten Zatschler"
+          },
+          {
+            "op": "+",
+            "text": "Date: 30 November 2026"
+          },
+          {
+            "op": "+",
+            "text": "Table of Contents"
+          },
+          {
+            "op": "+",
+            "text": "Summary"
+          },
+          {
+            "op": "+",
+            "text": "I – Background to the dispute"
+          },
+          {
+            "op": "+",
+            "text": "1. The ESAs’ Designation Decision of 11 November 2025"
+          },
+          {
+            "op": "+",
+            "text": "2. The Appeal brought by InterXion HeadQuarters B.V. and its subsidiaries (DLR) on 14"
+          },
+          {
+            "op": "+",
+            "text": "February 2026"
+          },
+          {
+            "op": "+",
+            "text": "II – The procedure"
+          },
+          {
+            "op": "+",
+            "text": "III – Grounds of appeal – Forms of Decision sought"
+          },
+          {
+            "op": "+",
+            "text": "1. Grounds of appeal"
+          },
+          {
+            "op": "+",
+            "text": "2. Forms of Decision sought"
+          },
+          {
+            "op": "+",
+            "text": "IV – Legal context"
+          },
+          {
+            "op": "+",
+            "text": "A. On DORA and the delegated and implementing acts adopted by its virtue"
+          },
+          {
+            "op": "+",
+            "text": "1. Overview"
+          },
+          {
+            "op": "+",
+            "text": "2. Key definitions"
+          },
+          {
+            "op": "+",
+            "text": "3. The key DORA Articles and the related considerations in recitals of DORA"
+          },
+          {
+            "op": "+",
+            "text": "3.1 Article 28 DORA"
+          },
+          {
+            "op": "+",
+            "text": "3.2 Article 31 DORA"
+          },
+          {
+            "op": "+",
+            "text": "3.3 Article 33 DORA"
+          },
+          {
+            "op": "+",
+            "text": "4. Key considerations and provisions of the Delegated Regulation"
+          },
+          {
+            "op": "+",
+            "text": "5. Key considerations and provisions of the Implementing Regulation"
+          },
+          {
+            "op": "+",
+            "text": "B. The right of appeal to the Board of Appeal (BoA) under Article 60(1) of the ESAs’"
+          },
+          {
+            "op": "+",
+            "text": "Regulations and the BoA’s powers under Article 60(4)-(5)"
+          },
+          {
+            "op": "+",
+            "text": "V – Admissibility of the Appeal"
+          },
+          {
+            "op": "+",
+            "text": "VI – Legal assessment"
+          },
+          {
+            "op": "+",
+            "text": "A. Objection 1: DLR’s services are not (by definition) ICT services"
+          },
+          {
+            "op": "+",
+            "text": "1. The Notice of Appeal"
+          },
+          {
+            "op": "+",
+            "text": "2. The ESAs Response"
+          },
+          {
+            "op": "+",
+            "text": "3. The Appellant’s Reply"
+          },
+          {
+            "op": "+",
+            "text": "4. The ESAs Rejoinder"
+          },
+          {
+            "op": "+",
+            "text": "5. Assessment"
+          },
+          {
+            "op": "+",
+            "text": "2"
+          },
+          {
+            "op": "+",
+            "text": "5.1 General aspects of DORA and its structure"
+          },
+          {
+            "op": "+",
+            "text": "5.1.1 On the system of the rules in DORA – including the regime governing ICT third-party"
+          },
+          {
+            "op": "+",
+            "text": "risk"
+          },
+          {
+            "op": "+",
+            "text": "5.1.2 On the inherent coherence of the rules in DORA"
+          },
+          {
+            "op": "+",
+            "text": "5.1.3 The link: ICT services, ICT third-party service providers, critical ICT third-party service"
+          },
+          {
+            "op": "+",
+            "text": "providers"
+          },
+          {
+            "op": "+",
+            "text": "5.2 Definition of ‘ICT services’ under Article 3, point (21) – and the considerations in recital"
+          },
+          {
+            "op": "+",
+            "text": "(35)"
+          },
+          {
+            "op": "+",
+            "text": "5.2.1 Introduction"
+          },
+          {
+            "op": "+",
+            "text": "5.2.2 The Appellant’s and the ESAs’ views"
+          },
+          {
+            "op": "+",
+            "text": "5.2.3 The position of the Board of Appeal (BoA)"
+          },
+          {
+            "op": "+",
+            "text": "5.3 The legal importance (significance) of recitals"
+          },
+          {
+            "op": "+",
+            "text": "5.4 On Articles 6(2) and 33(3) DORA"
+          },
+          {
+            "op": "+",
+            "text": "5.5 On the alignment of the Delegated and Implementing Regulations with the definition of"
+          },
+          {
+            "op": "+",
+            "text": "ICT services"
+          },
+          {
+            "op": "+",
+            "text": "5.6 The role of NIS2"
+          },
+          {
+            "op": "+",
+            "text": "5.7 The role of other DORA provisions referred to in the Appellant’s Reply"
+          },
+          {
+            "op": "+",
+            "text": "5.8 Interim conclusion"
+          },
+          {
+            "op": "+",
+            "text": "B. Objection 2: The registers of information are not suitable to assess a provid"
+          }
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-12-23T13:11:47+00:00",
+      "id": "eba-op-resilience",
+      "name": "EBA - Operational Resilience",
+      "url": "https://www.eba.europa.eu/regulation-and-policy/operational-resilience",
+      "type": "page",
+      "status": "changed",
+      "previous_hash": "4dfdc352a5a7476fa0e63c0fcecb430520db42bc624dce9ff6091ef1dd097995",
+      "new_hash": "02b2fde487c69e0a9008d2b222254639d8004dc13de6382adca14db2b4c47a9e",
+      "diff": {
+        "added": 4,
+        "removed": 0,
+        "summary": "+4 aggiunte, -0 rimosse",
+        "truncated": false,
+        "lines": [
+          {
+            "op": " ",
+            "text": "Date"
+          },
+          {
+            "op": " ",
+            "text": "Apply"
+          },
+          {
+            "op": "+",
+            "text": "23 December 2026"
+          },
+          {
+            "op": "+",
+            "text": "Decision of the ESAs BoA on the designation of InterXion HeadQuarters B.V. as an ICT third-party service provider critical for financial entities"
+          },
+          {
+            "op": "+",
+            "text": "Download document"
+          },
+          {
+            "op": "+",
+            "text": "View press release"
+          },
+          {
+            "op": " ",
+            "text": "29 January 2025"
+          },
+          {
+            "op": " ",
+            "text": "ESAs Decision on reporting of information for CTPP designation (corrigendum consolidated)"
+          }
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-12-23T13:11:33+00:00",
+      "id": "bankit-cyber-norme",
+      "name": "Banca d'Italia - Norme cyber (include DORA)",
+      "url": "https://www.bancaditalia.it/focus/cybersicurezza/norme-cyber/index.html",
+      "type": "page",
+      "status": "changed",
+      "previous_hash": "428ad5849dc7d48ef346fd592c4b7d410c299644d6b5aebf3fbc9147a4d61ef7",
+      "new_hash": "022804ead26c58d0bc986c224567e19eaa0ae0dcc5376392e44c0e1843bec80b",
+      "diff": {
+        "added": 2,
+        "removed": 2,
+        "summary": "+2 aggiunte, -2 rimosse",
+        "truncated": false,
+        "lines": [
+          {
+            "op": " ",
+            "text": "Incarichi di consulenza e di collaborazione professionale"
+          },
+          {
+            "op": " ",
+            "text": "Bandi di gara, contratti e fatturazione elettronica"
+          },
+          {
+            "op": "-",
+            "text": "Trasparenza dei dati e delle informazioni sull'organizzazione e sull'attività della Banca d'Italia"
+          },
+          {
+            "op": "+",
+            "text": "Amministrazione Trasparente"
+          },
+          {
+            "op": " ",
+            "text": "Protezione dei dati personali"
+          },
+          {
+            "op": " ",
+            "text": "Vai alla pagina Chi siamo"
+          },
+          {
+            "op": " ",
+            "text": "Open Data - metadati AgID (RDF)"
+          },
+          {
+            "op": " ",
+            "text": "Altre informazioni legali"
+          },
+          {
+            "op": "-",
+            "text": "Trasparenza"
+          },
+          {
+            "op": "+",
+            "text": "Amministrazione Trasparente"
+          },
+          {
+            "op": " ",
+            "text": "Protezione dei dati"
+          },
+          {
+            "op": " ",
+            "text": "Servizio di certificazione delle chiavi pubbliche"
+          }
+        ]
+      }
+    },
     {
       "timestamp": "2026-12-21T14:24:48+00:00",
       "id": "eur-lex-2022-2554",

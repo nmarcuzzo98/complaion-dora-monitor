@@ -32,7 +32,7 @@ Provvedimenti e accordi con altre autorità
 Partecipazioni in Società
 Incarichi di consulenza e di collaborazione professionale
 Bandi di gara, contratti e fatturazione elettronica
-Trasparenza dei dati e delle informazioni sull'organizzazione e sull'attività della Banca d'Italia
+Amministrazione Trasparente
 Protezione dei dati personali
 Vai alla pagina Chi siamo
 Link utili
@@ -408,7 +408,7 @@ Preferenze cookie
 Diritto d'autore e limiti di responsabilità
 Open Data - metadati AgID (RDF)
 Altre informazioni legali
-Trasparenza
+Amministrazione Trasparente
 Protezione dei dati
 Servizio di certificazione delle chiavi pubbliche
 Atti di notifica
