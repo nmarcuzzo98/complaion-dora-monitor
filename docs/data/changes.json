@@ -1,7 +1,17 @@
 {
-  "last_updated": "2026-12-26T12:36:47+00:00",
-  "total_events": 176,
+  "last_updated": "2026-12-27T12:52:03+00:00",
+  "total_events": 177,
   "events": [
+    {
+      "timestamp": "2026-12-27T12:45:04+00:00",
+      "id": "eur-lex-2022-2554",
+      "name": "EUR-Lex - Regolamento (UE) 2022/2554 DORA",
+      "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32022R2554",
+      "type": "page",
+      "status": "changed",
+      "previous_hash": "8403506f8c9bd53a590db26c8bcb9f8104f5aabccb8393ef212d2dfe6716b083",
+      "new_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
     {
       "timestamp": "2026-12-26T12:32:49+00:00",
       "id": "eur-lex-2022-2554",
