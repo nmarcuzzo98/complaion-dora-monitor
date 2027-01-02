@@ -4,7 +4,6 @@ MENU DI NAVIGAZIONE
 Strumenti
 English version
 EN
-Cerca nel sito
 L'IVASS in prospettiva
 Per i consumatori
 Per imprese e intermediari
@@ -114,40 +113,35 @@ Consob
 AGCM
 COVIP
 Ministero dell'Economia e delle Finanze
-Comitato per l'Educazione Finanziaria
+Quello che conta - il portale dell'educazione finanziaria
 Ministero delle Imprese e del Made in Italy
 EIOPA - European Insurance and Occupational Pensions Authority
 IAIS - International Association of Insurance Supervisors
 Ania
 Consap
 Numeri di contatto
-Contact Center Polizze CAT-NAT
+Contact Center Consumatori
 Numero Verde: 800 48 66 61
 dal Lunedì al Venerdì dalle 8:30 alle 14:30
 per chiamate dall'estero
 :
-+39 06 9435 8604
++39 06 404 14 679
 Contact Center Intermediari
 +39 06 404 14 680
 dal lunedì al venerdì dalle 8:30 alle 14:30
 Preventivatore Pubblico
 Numero Verde: 800 48 66 61
 dal Lunedì al Venerdì dalle 8:30 alle 14:30
-per chiamate dall'estero
-:
-+39 06 9435 8604
 © IVASS | C.F. 97730600588
-✕
 Informativa sui cookie:
 L'IVASS utilizza cookie tecnici e di terze parti per il funzionamento del sito: per maggiori informazioni e per sapere come abilitarli in modo selettivo leggere
 l'informativa sulla privacy
 . Utilizzare uno dei seguenti pulsanti per esprimere la propria preferenza. Se si clicca su “Chiudi/Rifiuta tutti i cookie” saranno attivati i soli cookie tecnici interni al sito.
 Accetta tutti i cookie
 Preferenze cookie
-Chiudi/Rifiuta tutti i cookie non necessari
+Chiudi/Rifiuta tutti i cookie
 go to
 english version
-✕
 About this site's cookies:
 IVASS uses technical and third-party cookies for the operation of the site: for more information and to know how to selectively enable cookies, read the
 Privacy Policy
@@ -155,6 +149,6 @@ Privacy Policy
 Click on one of the buttons below to express your preference. If you click "Close/Reject all cookies", only the internal technical cookies of the site will be activated.
 Accept all cookies
 Go to cookie preferences
-Close/Reject all non-essential cookies
+Close/Reject all cookies
 leggi la
 versione italiana

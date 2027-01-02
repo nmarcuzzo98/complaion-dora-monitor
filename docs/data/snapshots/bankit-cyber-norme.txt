@@ -32,7 +32,7 @@ Provvedimenti e accordi con altre autorità
 Partecipazioni in Società
 Incarichi di consulenza e di collaborazione professionale
 Bandi di gara, contratti e fatturazione elettronica
-Amministrazione Trasparente
+Trasparenza dei dati e delle informazioni sull'organizzazione e sull'attività della Banca d'Italia
 Protezione dei dati personali
 Vai alla pagina Chi siamo
 Link utili
@@ -113,25 +113,29 @@ Statistiche
 Statistiche
 Le ricerche, le analisi empiriche e i confronti internazionali sviluppati in Banca d'Italia si fondano su un vasto patrimonio di statistiche, elaborate e diffuse seguendo i migliori standard internazionali e messe a disposizione del pubblico.
 Vai alla pagina Statistiche
-Vai al Portale delle Statistiche
+Vai al video "The Dissemination of Banca d'Italia’s microdata"
 (si apre in una nuova finestra)
 In questa sezione
 tematiche
-Banche, moneta e istituzioni finanziarie
-Mercato finanziario
+Banche, istituzioni finanziarie, moneta e mercato finanziario
 Conti finanziari, patrimoniali e distributivi
-Rapporti con l'Estero
 Finanza pubblica
-Famiglie
-Imprese
-Attività economica e prezzi
+Rapporti con l'Estero
 Sistema dei pagamenti
+Indagini su famiglie e imprese
+Principali indicatori dell'economia italiana e dell'area dell'euro
+Statistiche dell'Eurosistema
+Statistiche diffuse nelle pubblicazioni economiche
+Statistiche storiche
+diffusione dati
+Statistiche aggregate - Base Dati Statistica
+Dati granulari - Research Data Center
+IBIS - Serie storica bilanci Banca d'Italia
 raccolta dati
 Informazioni generali sulla raccolta dati
 Segnalazioni creditizie e finanziarie
 Centrale dei rischi
 Direct reporting e altre statistiche sull'estero
-Indagini su famiglie
 Indagine triennale derivati
 Sistema informativo statistico
 servizi
@@ -143,10 +147,7 @@ Elenco delle Società Veicolo di Cartolarizzazione (SVC)
 Collaborazione con altre Istituzioni
 Vai alla pagina Statistiche
 Link utili
-Base Dati Statistica
-(si apre in una nuova finestra)
-Research Data Center
-(si apre in una nuova finestra)
+Agenda delle Statistiche
 Scrivi a Statistiche
 Media
 Media
@@ -168,8 +169,6 @@ Vai alla pagina Media
 Link utili
 E-mail alert
 (si apre in una nuova finestra)
-Cerca nel sito
-|
 IT
 EN
 Go to english version
@@ -387,11 +386,10 @@ Glossario
 FAQ
 Siti correlati
 Unità di Informazione Finanziaria (UIF)
-Arbitro Bancario Finanziario (ABF)
+Arbitro Bancario e Finanziario (ABF)
 IVASS
 Premio per la scuola "Inventiamo una banconota"
 L'Economia per tutti
-Portale delle Statistiche
 Portale di prenotazione on-line delle visite a Palazzo Koch
 Mudem
 Altri siti
@@ -400,20 +398,19 @@ Convenzione Interbancaria per l'Automazione (CIPA)
 CERTFin
 Cooperazione PUMA
 Siti delle banche centrali
-Portale della vigilanza bancaria (SSM)
+Portale della vigilanza bancaria
 Comitato per le politiche macroprudenziali
 Informazioni su questo sito
 Informativa Privacy
 Preferenze cookie
-Diritto d'autore e limiti di responsabilità
-Open Data - metadati AgID (RDF)
+Disclaimer
+Copyright
 Altre informazioni legali
-Amministrazione Trasparente
+Trasparenza
 Protezione dei dati
 Servizio di certificazione delle chiavi pubbliche
 Atti di notifica
 Seguici su
-Instagram
 YouTube
 X - Banca d’Italia
 X - Ufficio Stampa
@@ -421,7 +418,7 @@ Linkedin
 RSS
 E-mail Alert
 © Banca d'Italia
-PARTITA IVA 00950501007
+IVA 00950501007
 Codice Fiscale 00997670583
 ✕
 Informativa sui cookie:

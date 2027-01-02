@@ -4,7 +4,6 @@ MENU DI NAVIGAZIONE
 Strumenti
 English version
 EN
-Cerca nel sito
 L'IVASS in prospettiva
 Per i consumatori
 Per imprese e intermediari
@@ -87,7 +86,7 @@ IAIS - International Association of Insurance Supervisors
 Ania
 Consap
 Numeri di contatto
-Contact Center Polizze CAT-NAT
+Contact Center Consumatori
 Numero Verde: 800 48 66 61
 dal Lunedì al Venerdì dalle 8:30 alle 14:30
 per chiamate dall'estero

@@ -1,7 +1,665 @@
 {
-  "last_updated": "2027-01-01T14:39:43+00:00",
-  "total_events": 178,
+  "last_updated": "2027-01-02T13:11:12+00:00",
+  "total_events": 181,
   "events": [
+    {
+      "timestamp": "2027-01-02T13:07:17+00:00",
+      "id": "ivass-reg-2554",
+      "name": "IVASS - Regolamento (UE) 2022/2554",
+      "url": "https://www.ivass.it/normativa/internazionale/internazionale-ue/regolamenti-europei/re-2022-2554/index.html",
+      "type": "page",
+      "status": "changed",
+      "previous_hash": "6ba3476e185c79463ed6cafc4caf483968302dec03ec60675fe42d92406f0798",
+      "new_hash": "20135b477ad41cbb0979fcf1afe9b669688fb7395c6196d6f1cc68211f93fb46",
+      "diff": {
+        "added": 1,
+        "removed": 2,
+        "summary": "+1 aggiunte, -2 rimosse",
+        "truncated": false,
+        "lines": [
+          {
+            "op": " ",
+            "text": "English version"
+          },
+          {
+            "op": " ",
+            "text": "EN"
+          },
+          {
+            "op": "-",
+            "text": "Cerca nel sito"
+          },
+          {
+            "op": " ",
+            "text": "L'IVASS in prospettiva"
+          },
+          {
+            "op": " ",
+            "text": "Per i consumatori"
+          },
+          {
+            "op": " ",
+            "text": "Consap"
+          },
+          {
+            "op": " ",
+            "text": "Numeri di contatto"
+          },
+          {
+            "op": "-",
+            "text": "Contact Center Polizze CAT-NAT"
+          },
+          {
+            "op": "+",
+            "text": "Contact Center Consumatori"
+          },
+          {
+            "op": " ",
+            "text": "Numero Verde: 800 48 66 61"
+          },
+          {
+            "op": " ",
+            "text": "dal Lunedì al Venerdì dalle 8:30 alle 14:30"
+          }
+        ]
+      }
+    },
+    {
+      "timestamp": "2027-01-02T13:07:15+00:00",
+      "id": "ivass-dora",
+      "name": "IVASS - DORA (Operatori)",
+      "url": "https://www.ivass.it/operatori/dora/index.html",
+      "type": "page",
+      "status": "changed",
+      "previous_hash": "4cfb69b12bddea49a282dfbebc915ee03119c5ee5e3860746e0806131a38a869",
+      "new_hash": "6c79bd11f54dce2f175273edaca8807c3e7f6b4b1712365e363b0253018eb669",
+      "diff": {
+        "added": 5,
+        "removed": 11,
+        "summary": "+5 aggiunte, -11 rimosse",
+        "truncated": false,
+        "lines": [
+          {
+            "op": " ",
+            "text": "English version"
+          },
+          {
+            "op": " ",
+            "text": "EN"
+          },
+          {
+            "op": "-",
+            "text": "Cerca nel sito"
+          },
+          {
+            "op": " ",
+            "text": "L'IVASS in prospettiva"
+          },
+          {
+            "op": " ",
+            "text": "Per i consumatori"
+          },
+          {
+            "op": " ",
+            "text": "COVIP"
+          },
+          {
+            "op": " ",
+            "text": "Ministero dell'Economia e delle Finanze"
+          },
+          {
+            "op": "-",
+            "text": "Comitato per l'Educazione Finanziaria"
+          },
+          {
+            "op": "+",
+            "text": "Quello che conta - il portale dell'educazione finanziaria"
+          },
+          {
+            "op": " ",
+            "text": "Ministero delle Imprese e del Made in Italy"
+          },
+          {
+            "op": " ",
+            "text": "EIOPA - European Insurance and Occupational Pensions Authority"
+          },
+          {
+            "op": " ",
+            "text": "Consap"
+          },
+          {
+            "op": " ",
+            "text": "Numeri di contatto"
+          },
+          {
+            "op": "-",
+            "text": "Contact Center Polizze CAT-NAT"
+          },
+          {
+            "op": "+",
+            "text": "Contact Center Consumatori"
+          },
+          {
+            "op": " ",
+            "text": "Numero Verde: 800 48 66 61"
+          },
+          {
+            "op": " ",
+            "text": "dal Lunedì al Venerdì dalle 8:30 alle 14:30"
+          },
+          {
+            "op": " ",
+            "text": "per chiamate dall'estero"
+          },
+          {
+            "op": " ",
+            "text": ":"
+          },
+          {
+            "op": "-",
+            "text": "+39 06 9435 8604"
+          },
+          {
+            "op": "+",
+            "text": "+39 06 404 14 679"
+          },
+          {
+            "op": " ",
+            "text": "Contact Center Intermediari"
+          },
+          {
+            "op": " ",
+            "text": "+39 06 404 14 680"
+          },
+          {
+            "op": " ",
+            "text": "Numero Verde: 800 48 66 61"
+          },
+          {
+            "op": " ",
+            "text": "dal Lunedì al Venerdì dalle 8:30 alle 14:30"
+          },
+          {
+            "op": "-",
+            "text": "per chiamate dall'estero"
+          },
+          {
+            "op": "-",
+            "text": ":"
+          },
+          {
+            "op": "-",
+            "text": "+39 06 9435 8604"
+          },
+          {
+            "op": " ",
+            "text": "© IVASS | C.F. 97730600588"
+          },
+          {
+            "op": "-",
+            "text": "✕"
+          },
+          {
+            "op": " ",
+            "text": "Informativa sui cookie:"
+          },
+          {
+            "op": " ",
+            "text": "L'IVASS utilizza cookie tecnici e di terze parti per il funzionamento del sito: per maggiori informazioni e per sapere come abilitarli in modo selettivo leggere"
+          },
+          {
+            "op": " ",
+            "text": "Accetta tutti i cookie"
+          },
+          {
+            "op": " ",
+            "text": "Preferenze cookie"
+          },
+          {
+            "op": "-",
+            "text": "Chiudi/Rifiuta tutti i cookie non necessari"
+          },
+          {
+            "op": "+",
+            "text": "Chiudi/Rifiuta tutti i cookie"
+          },
+          {
+            "op": " ",
+            "text": "go to"
+          },
+          {
+            "op": " ",
+            "text": "english version"
+          },
+          {
+            "op": "-",
+            "text": "✕"
+          },
+          {
+            "op": " ",
+            "text": "About this site's cookies:"
+          },
+          {
+            "op": " ",
+            "text": "IVASS uses technical and third-party cookies for the operation of the site: for more information and to know how to selectively enable cookies, read the"
+          },
+          {
+            "op": " ",
+            "text": "Accept all cookies"
+          },
+          {
+            "op": " ",
+            "text": "Go to cookie preferences"
+          },
+          {
+            "op": "-",
+            "text": "Close/Reject all non-essential cookies"
+          },
+          {
+            "op": "+",
+            "text": "Close/Reject all cookies"
+          },
+          {
+            "op": " ",
+            "text": "leggi la"
+          },
+          {
+            "op": " ",
+            "text": "versione italiana"
+          }
+        ]
+      }
+    },
+    {
+      "timestamp": "2027-01-02T13:07:10+00:00",
+      "id": "bankit-cyber-norme",
+      "name": "Banca d'Italia - Norme cyber (include DORA)",
+      "url": "https://www.bancaditalia.it/focus/cybersicurezza/norme-cyber/index.html",
+      "type": "page",
+      "status": "changed",
+      "previous_hash": "022804ead26c58d0bc986c224567e19eaa0ae0dcc5376392e44c0e1843bec80b",
+      "new_hash": "75fcc41c21bf14d934261efacd7a7897214104040137a4c9f2a28680a558bb1c",
+      "diff": {
+        "added": 20,
+        "removed": 23,
+        "summary": "+20 aggiunte, -23 rimosse",
+        "truncated": false,
+        "lines": [
+          {
+            "op": " ",
+            "text": "Incarichi di consulenza e di collaborazione professionale"
+          },
+          {
+            "op": " ",
+            "text": "Bandi di gara, contratti e fatturazione elettronica"
+          },
+          {
+            "op": "-",
+            "text": "Amministrazione Trasparente"
+          },
+          {
+            "op": "+",
+            "text": "Trasparenza dei dati e delle informazioni sull'organizzazione e sull'attività della Banca d'Italia"
+          },
+          {
+            "op": " ",
+            "text": "Protezione dei dati personali"
+          },
+          {
+            "op": " ",
+            "text": "Vai alla pagina Chi siamo"
+          },
+          {
+            "op": " ",
+            "text": "Le ricerche, le analisi empiriche e i confronti internazionali sviluppati in Banca d'Italia si fondano su un vasto patrimonio di statistiche, elaborate e diffuse seguendo i migliori standard internazionali e messe a disposizione del pubblico."
+          },
+          {
+            "op": " ",
+            "text": "Vai alla pagina Statistiche"
+          },
+          {
+            "op": "-",
+            "text": "Vai al Portale delle Statistiche"
+          },
+          {
+            "op": "+",
+            "text": "Vai al video \"The Dissemination of Banca d'Italia’s microdata\""
+          },
+          {
+            "op": " ",
+            "text": "(si apre in una nuova finestra)"
+          },
+          {
+            "op": " ",
+            "text": "In questa sezione"
+          },
+          {
+            "op": " ",
+            "text": "tematiche"
+          },
+          {
+            "op": "-",
+            "text": "Banche, moneta e istituzioni finanziarie"
+          },
+          {
+            "op": "-",
+            "text": "Mercato finanziario"
+          },
+          {
+            "op": "+",
+            "text": "Banche, istituzioni finanziarie, moneta e mercato finanziario"
+          },
+          {
+            "op": " ",
+            "text": "Conti finanziari, patrimoniali e distributivi"
+          },
+          {
+            "op": "+",
+            "text": "Finanza pubblica"
+          },
+          {
+            "op": " ",
+            "text": "Rapporti con l'Estero"
+          },
+          {
+            "op": "-",
+            "text": "Finanza pubblica"
+          },
+          {
+            "op": "-",
+            "text": "Famiglie"
+          },
+          {
+            "op": "-",
+            "text": "Imprese"
+          },
+          {
+            "op": "-",
+            "text": "Attività economica e prezzi"
+          },
+          {
+            "op": " ",
+            "text": "Sistema dei pagamenti"
+          },
+          {
+            "op": "+",
+            "text": "Indagini su famiglie e imprese"
+          },
+          {
+            "op": "+",
+            "text": "Principali indicatori dell'economia italiana e dell'area dell'euro"
+          },
+          {
+            "op": "+",
+            "text": "Statistiche dell'Eurosistema"
+          },
+          {
+            "op": "+",
+            "text": "Statistiche diffuse nelle pubblicazioni economiche"
+          },
+          {
+            "op": "+",
+            "text": "Statistiche storiche"
+          },
+          {
+            "op": "+",
+            "text": "diffusione dati"
+          },
+          {
+            "op": "+",
+            "text": "Statistiche aggregate - Base Dati Statistica"
+          },
+          {
+            "op": "+",
+            "text": "Dati granulari - Research Data Center"
+          },
+          {
+            "op": "+",
+            "text": "IBIS - Serie storica bilanci Banca d'Italia"
+          },
+          {
+            "op": " ",
+            "text": "raccolta dati"
+          },
+          {
+            "op": " ",
+            "text": "Informazioni generali sulla raccolta dati"
+          },
+          {
+            "op": " ",
+            "text": "Centrale dei rischi"
+          },
+          {
+            "op": " ",
+            "text": "Direct reporting e altre statistiche sull'estero"
+          },
+          {
+            "op": "-",
+            "text": "Indagini su famiglie"
+          },
+          {
+            "op": " ",
+            "text": "Indagine triennale derivati"
+          },
+          {
+            "op": " ",
+            "text": "Sistema informativo statistico"
+          },
+          {
+            "op": " ",
+            "text": "Vai alla pagina Statistiche"
+          },
+          {
+            "op": " ",
+            "text": "Link utili"
+          },
+          {
+            "op": "-",
+            "text": "Base Dati Statistica"
+          },
+          {
+            "op": "-",
+            "text": "(si apre in una nuova finestra)"
+          },
+          {
+            "op": "-",
+            "text": "Research Data Center"
+          },
+          {
+            "op": "-",
+            "text": "(si apre in una nuova finestra)"
+          },
+          {
+            "op": "+",
+            "text": "Agenda delle Statistiche"
+          },
+          {
+            "op": " ",
+            "text": "Scrivi a Statistiche"
+          },
+          {
+            "op": " ",
+            "text": "Media"
+          },
+          {
+            "op": " ",
+            "text": "E-mail alert"
+          },
+          {
+            "op": " ",
+            "text": "(si apre in una nuova finestra)"
+          },
+          {
+            "op": "-",
+            "text": "Cerca nel sito"
+          },
+          {
+            "op": "-",
+            "text": "|"
+          },
+          {
+            "op": " ",
+            "text": "IT"
+          },
+          {
+            "op": " ",
+            "text": "EN"
+          },
+          {
+            "op": " ",
+            "text": "Siti correlati"
+          },
+          {
+            "op": " ",
+            "text": "Unità di Informazione Finanziaria (UIF)"
+          },
+          {
+            "op": "-",
+            "text": "Arbitro Bancario Finanziario (ABF)"
+          },
+          {
+            "op": "+",
+            "text": "Arbitro Bancario e Finanziario (ABF)"
+          },
+          {
+            "op": " ",
+            "text": "IVASS"
+          },
+          {
+            "op": " ",
+            "text": "Premio per la scuola \"Inventiamo una banconota\""
+          },
+          {
+            "op": " ",
+            "text": "L'Economia per tutti"
+          },
+          {
+            "op": "-",
+            "text": "Portale delle Statistiche"
+          },
+          {
+            "op": " ",
+            "text": "Portale di prenotazione on-line delle visite a Palazzo Koch"
+          },
+          {
+            "op": " ",
+            "text": "Mudem"
+          },
+          {
+            "op": " ",
+            "text": "Cooperazione PUMA"
+          },
+          {
+            "op": " ",
+            "text": "Siti delle banche centrali"
+          },
+          {
+            "op": "-",
+            "text": "Portale della vigilanza bancaria (SSM)"
+          },
+          {
+            "op": "+",
+            "text": "Portale della vigilanza bancaria"
+          },
+          {
+            "op": " ",
+            "text": "Comitato per le politiche macroprudenziali"
+          },
+          {
+            "op": " ",
+            "text": "Informazioni su questo sito"
+          },
+          {
+            "op": " ",
+            "text": "Informativa Privacy"
+          },
+          {
+            "op": " ",
+            "text": "Preferenze cookie"
+          },
+          {
+            "op": "-",
+            "text": "Diritto d'autore e limiti di responsabilità"
+          },
+          {
+            "op": "-",
+            "text": "Open Data - metadati AgID (RDF)"
+          },
+          {
+            "op": "+",
+            "text": "Disclaimer"
+          },
+          {
+            "op": "+",
+            "text": "Copyright"
+          },
+          {
+            "op": " ",
+            "text": "Altre informazioni legali"
+          },
+          {
+            "op": "-",
+            "text": "Amministrazione Trasparente"
+          },
+          {
+            "op": "+",
+            "text": "Trasparenza"
+          },
+          {
+            "op": " ",
+            "text": "Protezione dei dati"
+          },
+          {
+            "op": " ",
+            "text": "Servizio di certificazione delle chiavi pubbliche"
+          },
+          {
+            "op": " ",
+            "text": "Atti di notifica"
+          },
+          {
+            "op": " ",
+            "text": "Seguici su"
+          },
+          {
+            "op": "-",
+            "text": "Instagram"
+          },
+          {
+            "op": " ",
+            "text": "YouTube"
+          },
+          {
+            "op": " ",
+            "text": "X - Banca d’Italia"
+          },
+          {
+            "op": " ",
+            "text": "E-mail Alert"
+          },
+          {
+            "op": " ",
+            "text": "© Banca d'Italia"
+          },
+          {
+            "op": "-",
+            "text": "PARTITA IVA 00950501007"
+          },
+          {
+            "op": "+",
+            "text": "IVA 00950501007"
+          },
+          {
+            "op": " ",
+            "text": "Codice Fiscale 00997670583"
+          },
+          {
+            "op": " ",
+            "text": "✕"
+          }
+        ]
+      }
+    },
     {
       "timestamp": "2027-01-01T14:36:00+00:00",
       "id": "ecb-supervision-priorities",
